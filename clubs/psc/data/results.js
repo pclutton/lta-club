@@ -2,18 +2,18 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-11-29T01:55:45.763Z",
+  "generatedAt": "2026-11-29T15:25:02.432Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
-    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 6,
       "teams": 24,
-      "refreshed": 12,
-      "failed": 0
+      "matches": 554,
+      "players": 55,
+      "stale": 0
     },
     "competitions": [
       {
@@ -38,19 +38,19 @@ window.__RESULTS__ = {
         "id": "knockouts",
         "name": "Knockout Competitions",
         "stale": false,
-        "asOf": "2026-11-28"
+        "asOf": "2026-11-29"
       },
       {
         "id": "61ce80d5",
         "name": "Middlesex Youth & National League - Summer 2026",
         "stale": false,
-        "asOf": "2026-11-28"
+        "asOf": "2026-11-29"
       },
       {
         "id": "90416c0a",
         "name": "Middlesex Summer League 2026",
         "stale": false,
-        "asOf": "2026-11-28"
+        "asOf": "2026-11-29"
       }
     ]
   },
@@ -445,11 +445,12 @@ window.__RESULTS__ = {
           "leagueUrl": "https://competitions.lta.org.uk/league/676686EB-7D35-4816-9BE5-DDEC7913DA16/draw/16",
           "position": 6,
           "of": 6,
-          "played": 2,
+          "played": 3,
           "won": 0,
-          "lost": 2,
+          "lost": 3,
           "points": 0,
           "form": [
+            "L",
             "L",
             "L"
           ],
@@ -457,13 +458,14 @@ window.__RESULTS__ = {
             {
               "rank": 1,
               "name": "The Queens Club Limited 1",
-              "played": 2,
-              "won": 2,
+              "played": 3,
+              "won": 3,
               "drawn": 0,
               "lost": 0,
-              "rubbers": "24-0",
-              "points": 4,
+              "rubbers": "36-0",
+              "points": 6,
               "form": [
+                "W",
                 "W",
                 "W"
               ]
@@ -484,20 +486,6 @@ window.__RESULTS__ = {
             },
             {
               "rank": 3,
-              "name": "West Middlesex Lawn Tennis Club Ltd 1",
-              "played": 2,
-              "won": 1,
-              "drawn": 0,
-              "lost": 1,
-              "rubbers": "16-8",
-              "points": 2,
-              "form": [
-                "L",
-                "W"
-              ]
-            },
-            {
-              "rank": 4,
               "name": "David Lloyd Club Finchley 1",
               "played": 2,
               "won": 1,
@@ -511,29 +499,46 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 5,
+              "rank": 4,
               "name": "Uxbridge LTC 1",
-              "played": 2,
-              "won": 0,
+              "played": 3,
+              "won": 1,
               "drawn": 0,
               "lost": 2,
-              "rubbers": "10-14",
-              "points": 0,
+              "rubbers": "22-14",
+              "points": 2,
               "form": [
                 "L",
+                "L",
+                "W"
+              ]
+            },
+            {
+              "rank": 5,
+              "name": "West Middlesex Lawn Tennis Club Ltd 1",
+              "played": 3,
+              "won": 1,
+              "drawn": 0,
+              "lost": 2,
+              "rubbers": "16-20",
+              "points": 2,
+              "form": [
+                "L",
+                "W",
                 "L"
               ]
             },
             {
               "rank": 6,
               "name": "Paddington Sports Club 1",
-              "played": 2,
+              "played": 3,
               "won": 0,
               "drawn": 0,
-              "lost": 2,
-              "rubbers": "0-24",
+              "lost": 3,
+              "rubbers": "0-36",
               "points": 0,
               "form": [
+                "L",
                 "L",
                 "L"
               ]
@@ -592,15 +597,15 @@ window.__RESULTS__ = {
             {
               "home": "Paddington Sports Club 1",
               "away": "Uxbridge LTC 1",
-              "hs": null,
-              "as": null,
+              "hs": 0,
+              "as": 12,
               "date": "Sun 29/11/2026"
             },
             {
               "home": "The Queens Club Limited 1",
               "away": "West Middlesex Lawn Tennis Club Ltd 1",
-              "hs": null,
-              "as": null,
+              "hs": 12,
+              "as": 0,
               "date": "Sun 29/11/2026"
             },
             {
@@ -650,6 +655,12 @@ window.__RESULTS__ = {
           "fixtures": [],
           "players": [
             {
+              "name": "Raphael Zechner",
+              "won": 0,
+              "lost": 1,
+              "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/806"
+            },
+            {
               "name": "Theo Petzing",
               "won": 0,
               "lost": 2,
@@ -664,13 +675,13 @@ window.__RESULTS__ = {
             {
               "name": "George Schwarzkopf",
               "won": 0,
-              "lost": 4,
+              "lost": 6,
               "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/651"
             },
             {
               "name": "Nicolas Dewell",
               "won": 0,
-              "lost": 4,
+              "lost": 6,
               "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/648"
             }
           ]
@@ -3985,8 +3996,8 @@ window.__RESULTS__ = {
       "id": "knockouts",
       "name": "Knockout Competitions",
       "status": "current",
-      "lastSeen": "2026-11-28",
-      "asOf": "2026-11-28",
+      "lastSeen": "2026-11-29",
+      "asOf": "2026-11-29",
       "stale": false,
       "teams": [],
       "knockouts": [
@@ -4035,8 +4046,8 @@ window.__RESULTS__ = {
       "id": "61ce80d5",
       "name": "Middlesex Youth & National League - Summer 2026",
       "status": "completed",
-      "lastSeen": "2026-11-28",
-      "asOf": "2026-11-28",
+      "lastSeen": "2026-11-29",
+      "asOf": "2026-11-29",
       "stale": false,
       "teams": [
         {
@@ -5072,8 +5083,8 @@ window.__RESULTS__ = {
       "id": "90416c0a",
       "name": "Middlesex Summer League 2026",
       "status": "completed",
-      "lastSeen": "2026-11-28",
-      "asOf": "2026-11-28",
+      "lastSeen": "2026-11-29",
+      "asOf": "2026-11-29",
       "stale": false,
       "teams": [
         {
@@ -8961,6 +8972,13 @@ window.__RESULTS__ = {
           "played": 1
         },
         {
+          "name": "Raphael Zechner",
+          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/806",
+          "won": 0,
+          "lost": 1,
+          "played": 1
+        },
+        {
           "name": "Aakash Vanchi Nath",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/2098",
           "won": 0,
@@ -9080,20 +9098,6 @@ window.__RESULTS__ = {
           "played": 4
         },
         {
-          "name": "George Schwarzkopf",
-          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/651",
-          "won": 0,
-          "lost": 4,
-          "played": 4
-        },
-        {
-          "name": "Nicolas Dewell",
-          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/648",
-          "won": 0,
-          "lost": 4,
-          "played": 4
-        },
-        {
           "name": "Sam Kennedy",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/723",
           "won": 0,
@@ -9113,6 +9117,20 @@ window.__RESULTS__ = {
           "won": 0,
           "lost": 4,
           "played": 4
+        },
+        {
+          "name": "George Schwarzkopf",
+          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/651",
+          "won": 0,
+          "lost": 6,
+          "played": 6
+        },
+        {
+          "name": "Nicolas Dewell",
+          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/648",
+          "won": 0,
+          "lost": 6,
+          "played": 6
         }
       ]
     },
@@ -10255,6 +10273,13 @@ window.__RESULTS__ = {
       "played": 1
     },
     {
+      "name": "Raphael Zechner",
+      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/806",
+      "won": 0,
+      "lost": 1,
+      "played": 1
+    },
+    {
       "name": "Aakash Vanchi Nath",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/2098",
       "won": 0,
@@ -10374,20 +10399,6 @@ window.__RESULTS__ = {
       "played": 4
     },
     {
-      "name": "George Schwarzkopf",
-      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/651",
-      "won": 0,
-      "lost": 4,
-      "played": 4
-    },
-    {
-      "name": "Nicolas Dewell",
-      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/648",
-      "won": 0,
-      "lost": 4,
-      "played": 4
-    },
-    {
       "name": "Sam Kennedy",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/723",
       "won": 0,
@@ -10407,6 +10418,20 @@ window.__RESULTS__ = {
       "won": 0,
       "lost": 4,
       "played": 4
+    },
+    {
+      "name": "George Schwarzkopf",
+      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/651",
+      "won": 0,
+      "lost": 6,
+      "played": 6
+    },
+    {
+      "name": "Nicolas Dewell",
+      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/648",
+      "won": 0,
+      "lost": 6,
+      "played": 6
     }
   ]
 };
