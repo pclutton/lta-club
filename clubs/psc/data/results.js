@@ -2,7 +2,7 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-11-29T20:08:25.310Z",
+  "generatedAt": "2026-11-30T02:32:09.028Z",
   "sample": false,
   "health": {
     "ok": true,
@@ -20,19 +20,19 @@ window.__RESULTS__ = {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2026-11-29"
+        "asOf": "2026-11-30"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2026-11-29"
+        "asOf": "2026-11-30"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2026-11-29"
+        "asOf": "2026-11-30"
       },
       {
         "id": "knockouts",
@@ -59,8 +59,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2026-11-29",
-      "asOf": "2026-11-29",
+      "lastSeen": "2026-11-30",
+      "asOf": "2026-11-30",
       "stale": false,
       "teams": [
         {
@@ -81,6 +81,20 @@ window.__RESULTS__ = {
           "standings": [
             {
               "rank": 1,
+              "name": "Coolhurst LTC 1",
+              "played": 2,
+              "won": 1,
+              "drawn": 0,
+              "lost": 1,
+              "rubbers": "6-2",
+              "points": 7,
+              "form": [
+                "L",
+                "W"
+              ]
+            },
+            {
+              "rank": 2,
               "name": "Halton Tennis Centre 1",
               "played": 1,
               "won": 1,
@@ -93,7 +107,7 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 2,
+              "rank": 3,
               "name": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
               "played": 1,
               "won": 1,
@@ -106,20 +120,21 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 3,
+              "rank": 4,
               "name": "Harpenden LTC 1",
-              "played": 1,
+              "played": 2,
               "won": 1,
               "drawn": 0,
-              "lost": 0,
-              "rubbers": "3-1",
+              "lost": 1,
+              "rubbers": "3-5",
               "points": 4,
               "form": [
-                "W"
+                "W",
+                "L"
               ]
             },
             {
-              "rank": 4,
+              "rank": 5,
               "name": "St Albans Lawn Tennis Club 1",
               "played": 1,
               "won": 1,
@@ -129,19 +144,6 @@ window.__RESULTS__ = {
               "points": 3,
               "form": [
                 "W"
-              ]
-            },
-            {
-              "rank": 5,
-              "name": "Coolhurst LTC 1",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "rubbers": "2-2",
-              "points": 2,
-              "form": [
-                "L"
               ]
             },
             {
@@ -229,8 +231,8 @@ window.__RESULTS__ = {
             {
               "home": "Coolhurst LTC 1",
               "away": "Harpenden LTC 1",
-              "hs": null,
-              "as": null,
+              "hs": 4,
+              "as": 0,
               "date": "Sun 29/11/2026"
             },
             {
@@ -434,8 +436,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2026-11-29",
-      "asOf": "2026-11-29",
+      "lastSeen": "2026-11-30",
+      "asOf": "2026-11-30",
       "stale": false,
       "teams": [
         {
@@ -1315,8 +1317,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2026-11-29",
-      "asOf": "2026-11-29",
+      "lastSeen": "2026-11-30",
+      "asOf": "2026-11-30",
       "stale": false,
       "teams": [
         {
