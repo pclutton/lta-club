@@ -2,37 +2,37 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-11-30T18:50:33.984Z",
+  "generatedAt": "2026-12-01T01:27:17.493Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
+    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 7,
       "teams": 26,
-      "matches": 552,
-      "players": 35,
-      "stale": 0
+      "refreshed": 6,
+      "failed": 0
     },
     "competitions": [
       {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2026-11-30"
+        "asOf": "2026-12-01"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2026-11-30"
+        "asOf": "2026-12-01"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2026-11-30"
+        "asOf": "2026-12-01"
       },
       {
         "id": "knockouts",
@@ -65,8 +65,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2026-11-30",
-      "asOf": "2026-11-30",
+      "lastSeen": "2026-12-01",
+      "asOf": "2026-12-01",
       "stale": false,
       "teams": [
         {
@@ -115,6 +115,21 @@ window.__RESULTS__ = {
             },
             {
               "rank": 3,
+              "name": "Windsor Lawn Tennis Club 1",
+              "played": 3,
+              "won": 1,
+              "drawn": 0,
+              "lost": 2,
+              "rubbers": "6-6",
+              "points": 7,
+              "form": [
+                "L",
+                "L",
+                "W"
+              ]
+            },
+            {
+              "rank": 4,
               "name": "Halton Tennis Centre 1",
               "played": 2,
               "won": 1,
@@ -128,29 +143,16 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 4,
-              "name": "Windsor Lawn Tennis Club 1",
+              "rank": 5,
+              "name": "Harpenden LTC 1",
               "played": 2,
               "won": 0,
               "drawn": 0,
               "lost": 2,
-              "rubbers": "2-6",
-              "points": 2,
-              "form": [
-                "L",
-                "L"
-              ]
-            },
-            {
-              "rank": 5,
-              "name": "Harpenden LTC 1",
-              "played": 1,
-              "won": 0,
-              "drawn": 0,
-              "lost": 1,
-              "rubbers": "1-3",
+              "rubbers": "1-7",
               "points": 1,
               "form": [
+                "L",
                 "L"
               ]
             },
@@ -264,8 +266,8 @@ window.__RESULTS__ = {
             {
               "home": "Windsor Lawn Tennis Club 1",
               "away": "Harpenden LTC 1",
-              "hs": null,
-              "as": null,
+              "hs": 4,
+              "as": 0,
               "date": "Sun 29/11/2026"
             },
             {
@@ -870,8 +872,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2026-11-30",
-      "asOf": "2026-11-30",
+      "lastSeen": "2026-12-01",
+      "asOf": "2026-12-01",
       "stale": false,
       "teams": [
         {
@@ -1214,8 +1216,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2026-11-30",
-      "asOf": "2026-11-30",
+      "lastSeen": "2026-12-01",
+      "asOf": "2026-12-01",
       "stale": false,
       "teams": [
         {
