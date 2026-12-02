@@ -2,61 +2,61 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-01T01:27:17.493Z",
+  "generatedAt": "2026-12-02T01:48:31.785Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
-    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 7,
       "teams": 26,
-      "refreshed": 6,
-      "failed": 0
+      "matches": 552,
+      "players": 36,
+      "stale": 0
     },
     "competitions": [
       {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-02"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-02"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2026-12-01"
+        "asOf": "2026-12-02"
       },
       {
         "id": "knockouts",
         "name": "Knockout Competitions",
         "stale": false,
-        "asOf": "2026-11-30"
+        "asOf": "2026-12-02"
       },
       {
         "id": "61ce80d5",
         "name": "Middlesex Youth & National League - Summer 2026",
         "stale": false,
-        "asOf": "2026-11-30"
+        "asOf": "2026-12-02"
       },
       {
         "id": "90416c0a",
         "name": "Middlesex Summer League 2026",
         "stale": false,
-        "asOf": "2026-11-30"
+        "asOf": "2026-12-02"
       },
       {
         "id": "3057a6b7",
         "name": "Seniors League 2026",
         "stale": false,
-        "asOf": "2026-11-30"
+        "asOf": "2026-12-02"
       }
     ]
   },
@@ -65,8 +65,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-01",
-      "asOf": "2026-12-01",
+      "lastSeen": "2026-12-02",
+      "asOf": "2026-12-02",
       "stale": false,
       "teams": [
         {
@@ -498,23 +498,39 @@ window.__RESULTS__ = {
           "leagueUrl": "https://competitions.lta.org.uk/league/F06AA797-DB87-4AAE-8882-A5C720EE2874/draw/11",
           "position": 1,
           "of": 8,
-          "played": 2,
+          "played": 3,
           "won": 2,
-          "lost": 0,
-          "points": 9,
+          "lost": 1,
+          "points": 10,
           "form": [
             "W",
+            "L",
             "W"
           ],
           "standings": [
             {
               "rank": 1,
               "name": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+              "played": 3,
+              "won": 2,
+              "drawn": 0,
+              "lost": 1,
+              "rubbers": "8-3",
+              "points": 10,
+              "form": [
+                "W",
+                "L",
+                "W"
+              ]
+            },
+            {
+              "rank": 2,
+              "name": "Windsor Lawn Tennis Club 1",
               "played": 2,
               "won": 2,
               "drawn": 0,
               "lost": 0,
-              "rubbers": "7-0",
+              "rubbers": "7-1",
               "points": 9,
               "form": [
                 "W",
@@ -522,7 +538,7 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 2,
+              "rank": 3,
               "name": "Coolhurst LTC 1",
               "played": 2,
               "won": 1,
@@ -536,7 +552,7 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 3,
+              "rank": 4,
               "name": "Halton Tennis Centre 1",
               "played": 1,
               "won": 1,
@@ -549,7 +565,7 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 4,
+              "rank": 5,
               "name": "Harpenden LTC 1",
               "played": 2,
               "won": 1,
@@ -563,7 +579,7 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 5,
+              "rank": 6,
               "name": "St Albans Lawn Tennis Club 1",
               "played": 1,
               "won": 1,
@@ -576,7 +592,7 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 6,
+              "rank": 7,
               "name": "Hazelwood Lawn Tennis & Squash Club 1",
               "played": 2,
               "won": 0,
@@ -590,26 +606,16 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 7,
-              "name": "Windsor Lawn Tennis Club 1",
-              "played": 0,
-              "won": 0,
-              "drawn": 0,
-              "lost": 0,
-              "rubbers": "0-0",
-              "points": 0,
-              "form": []
-            },
-            {
               "rank": 8,
               "name": "Paddington Sports Club 1",
-              "played": 2,
+              "played": 3,
               "won": 0,
               "drawn": 0,
-              "lost": 2,
-              "rubbers": "0-7",
+              "lost": 3,
+              "rubbers": "0-11",
               "points": 0,
               "form": [
+                "L",
                 "L",
                 "L"
               ]
@@ -633,8 +639,8 @@ window.__RESULTS__ = {
             {
               "home": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
               "away": "Windsor Lawn Tennis Club 1",
-              "hs": null,
-              "as": null,
+              "hs": 1,
+              "as": 3,
               "date": "Sun 08/11/2026"
             },
             {
@@ -668,8 +674,8 @@ window.__RESULTS__ = {
             {
               "home": "Windsor Lawn Tennis Club 1",
               "away": "Paddington Sports Club 1",
-              "hs": null,
-              "as": null,
+              "hs": 4,
+              "as": 0,
               "date": "Sun 29/11/2026"
             },
             {
@@ -823,16 +829,16 @@ window.__RESULTS__ = {
               "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/793"
             },
             {
-              "name": "Georgia Craven",
+              "name": "Georgia Lily Lynn-Browne",
               "won": 3,
-              "lost": 0,
-              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/790"
+              "lost": 1,
+              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1052"
             },
             {
-              "name": "Georgia Lily Lynn-Browne",
-              "won": 2,
-              "lost": 0,
-              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1052"
+              "name": "Georgia Craven",
+              "won": 3,
+              "lost": 2,
+              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/790"
             },
             {
               "name": "Georgie Walker",
@@ -843,7 +849,7 @@ window.__RESULTS__ = {
             {
               "name": "Olivia Parson",
               "won": 2,
-              "lost": 0,
+              "lost": 2,
               "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/956"
             },
             {
@@ -853,16 +859,16 @@ window.__RESULTS__ = {
               "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/791"
             },
             {
+              "name": "Jessica Ren",
+              "won": 1,
+              "lost": 1,
+              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/957"
+            },
+            {
               "name": "Hollie Smart",
               "won": 0,
               "lost": 0,
               "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/777"
-            },
-            {
-              "name": "Jessica Ren",
-              "won": 0,
-              "lost": 0,
-              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/957"
             }
           ]
         }
@@ -872,8 +878,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2026-12-01",
-      "asOf": "2026-12-01",
+      "lastSeen": "2026-12-02",
+      "asOf": "2026-12-02",
       "stale": false,
       "teams": [
         {
@@ -1216,8 +1222,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-01",
-      "asOf": "2026-12-01",
+      "lastSeen": "2026-12-02",
+      "asOf": "2026-12-02",
       "stale": false,
       "teams": [
         {
@@ -2009,8 +2015,8 @@ window.__RESULTS__ = {
       "id": "knockouts",
       "name": "Knockout Competitions",
       "status": "current",
-      "lastSeen": "2026-11-30",
-      "asOf": "2026-11-30",
+      "lastSeen": "2026-12-02",
+      "asOf": "2026-12-02",
       "stale": false,
       "teams": [],
       "knockouts": [
@@ -2066,8 +2072,8 @@ window.__RESULTS__ = {
       "id": "61ce80d5",
       "name": "Middlesex Youth & National League - Summer 2026",
       "status": "completed",
-      "lastSeen": "2026-11-30",
-      "asOf": "2026-11-30",
+      "lastSeen": "2026-12-02",
+      "asOf": "2026-12-02",
       "stale": false,
       "teams": [
         {
@@ -4781,8 +4787,8 @@ window.__RESULTS__ = {
       "id": "90416c0a",
       "name": "Middlesex Summer League 2026",
       "status": "completed",
-      "lastSeen": "2026-11-30",
-      "asOf": "2026-11-30",
+      "lastSeen": "2026-12-02",
+      "asOf": "2026-12-02",
       "stale": false,
       "teams": [
         {
@@ -8864,8 +8870,8 @@ window.__RESULTS__ = {
       "id": "3057a6b7",
       "name": "Seniors League 2026",
       "status": "completed",
-      "lastSeen": "2026-11-30",
-      "asOf": "2026-11-30",
+      "lastSeen": "2026-12-02",
+      "asOf": "2026-12-02",
       "stale": false,
       "teams": [
         {
@@ -9367,29 +9373,22 @@ window.__RESULTS__ = {
           "played": 5
         },
         {
+          "name": "Georgia Lily Lynn-Browne",
+          "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1052",
+          "won": 3,
+          "lost": 1,
+          "played": 4
+        },
+        {
           "name": "Georgia Craven",
           "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/790",
           "won": 3,
-          "lost": 0,
-          "played": 3
-        },
-        {
-          "name": "Georgia Lily Lynn-Browne",
-          "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1052",
-          "won": 2,
-          "lost": 0,
-          "played": 2
+          "lost": 2,
+          "played": 5
         },
         {
           "name": "Georgie Walker",
           "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/792",
-          "won": 2,
-          "lost": 0,
-          "played": 2
-        },
-        {
-          "name": "Olivia Parson",
-          "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/956",
           "won": 2,
           "lost": 0,
           "played": 2
@@ -9407,6 +9406,13 @@ window.__RESULTS__ = {
           "won": 2,
           "lost": 0,
           "played": 2
+        },
+        {
+          "name": "Olivia Parson",
+          "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/956",
+          "won": 2,
+          "lost": 2,
+          "played": 4
         },
         {
           "name": "Sunayna Sethi",
@@ -9446,6 +9452,13 @@ window.__RESULTS__ = {
         {
           "name": "Elena Ciampichetti",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/2249",
+          "won": 1,
+          "lost": 1,
+          "played": 2
+        },
+        {
+          "name": "Jessica Ren",
+          "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/957",
           "won": 1,
           "lost": 1,
           "played": 2
@@ -10787,29 +10800,22 @@ window.__RESULTS__ = {
       "played": 5
     },
     {
+      "name": "Georgia Lily Lynn-Browne",
+      "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1052",
+      "won": 3,
+      "lost": 1,
+      "played": 4
+    },
+    {
       "name": "Georgia Craven",
       "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/790",
       "won": 3,
-      "lost": 0,
-      "played": 3
-    },
-    {
-      "name": "Georgia Lily Lynn-Browne",
-      "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1052",
-      "won": 2,
-      "lost": 0,
-      "played": 2
+      "lost": 2,
+      "played": 5
     },
     {
       "name": "Georgie Walker",
       "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/792",
-      "won": 2,
-      "lost": 0,
-      "played": 2
-    },
-    {
-      "name": "Olivia Parson",
-      "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/956",
       "won": 2,
       "lost": 0,
       "played": 2
@@ -10827,6 +10833,13 @@ window.__RESULTS__ = {
       "won": 2,
       "lost": 0,
       "played": 2
+    },
+    {
+      "name": "Olivia Parson",
+      "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/956",
+      "won": 2,
+      "lost": 2,
+      "played": 4
     },
     {
       "name": "Sunayna Sethi",
@@ -10866,6 +10879,13 @@ window.__RESULTS__ = {
     {
       "name": "Elena Ciampichetti",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/2249",
+      "won": 1,
+      "lost": 1,
+      "played": 2
+    },
+    {
+      "name": "Jessica Ren",
+      "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/957",
       "won": 1,
       "lost": 1,
       "played": 2
