@@ -2,18 +2,18 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-06T02:10:05.866Z",
+  "generatedAt": "2026-12-06T15:32:20.048Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
-    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 6,
       "teams": 24,
-      "refreshed": 12,
-      "failed": 0
+      "matches": 554,
+      "players": 61,
+      "stale": 0
     },
     "competitions": [
       {
@@ -38,19 +38,19 @@ window.__RESULTS__ = {
         "id": "knockouts",
         "name": "Knockout Competitions",
         "stale": false,
-        "asOf": "2026-12-05"
+        "asOf": "2026-12-06"
       },
       {
         "id": "61ce80d5",
         "name": "Middlesex Youth & National League - Summer 2026",
         "stale": false,
-        "asOf": "2026-12-05"
+        "asOf": "2026-12-06"
       },
       {
         "id": "90416c0a",
         "name": "Middlesex Summer League 2026",
         "stale": false,
-        "asOf": "2026-12-05"
+        "asOf": "2026-12-06"
       }
     ]
   },
@@ -70,11 +70,12 @@ window.__RESULTS__ = {
           "leagueUrl": "https://competitions.lta.org.uk/league/F06AA797-DB87-4AAE-8882-A5C720EE2874/draw/11",
           "position": 8,
           "of": 8,
-          "played": 3,
+          "played": 4,
           "won": 0,
-          "lost": 3,
-          "points": 0,
+          "lost": 4,
+          "points": 1,
           "form": [
+            "L",
             "L",
             "L",
             "L"
@@ -139,6 +140,21 @@ window.__RESULTS__ = {
             },
             {
               "rank": 5,
+              "name": "St Albans Lawn Tennis Club 1",
+              "played": 3,
+              "won": 2,
+              "drawn": 0,
+              "lost": 1,
+              "rubbers": "5-7",
+              "points": 7,
+              "form": [
+                "W",
+                "L",
+                "W"
+              ]
+            },
+            {
+              "rank": 6,
               "name": "Harpenden LTC 1",
               "played": 2,
               "won": 1,
@@ -146,20 +162,6 @@ window.__RESULTS__ = {
               "lost": 1,
               "rubbers": "3-5",
               "points": 4,
-              "form": [
-                "W",
-                "L"
-              ]
-            },
-            {
-              "rank": 6,
-              "name": "St Albans Lawn Tennis Club 1",
-              "played": 2,
-              "won": 1,
-              "drawn": 0,
-              "lost": 1,
-              "rubbers": "2-6",
-              "points": 3,
               "form": [
                 "W",
                 "L"
@@ -182,13 +184,14 @@ window.__RESULTS__ = {
             {
               "rank": 8,
               "name": "Paddington Sports Club 1",
-              "played": 3,
+              "played": 4,
               "won": 0,
               "drawn": 0,
-              "lost": 3,
-              "rubbers": "0-11",
-              "points": 0,
+              "lost": 4,
+              "rubbers": "1-14",
+              "points": 1,
               "form": [
+                "L",
                 "L",
                 "L",
                 "L"
@@ -290,8 +293,8 @@ window.__RESULTS__ = {
             {
               "home": "Paddington Sports Club 1",
               "away": "St Albans Lawn Tennis Club 1",
-              "hs": null,
-              "as": null,
+              "hs": 1,
+              "as": 3,
               "date": "Sun 06/12/2026"
             },
             {
@@ -397,6 +400,18 @@ window.__RESULTS__ = {
           "fixtures": [],
           "players": [
             {
+              "name": "Annika Chai",
+              "won": 1,
+              "lost": 3,
+              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/931"
+            },
+            {
+              "name": "Irene Ouyang",
+              "won": 1,
+              "lost": 4,
+              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/796"
+            },
+            {
               "name": "Arabella Moen",
               "won": 0,
               "lost": 1,
@@ -407,12 +422,6 @@ window.__RESULTS__ = {
               "won": 0,
               "lost": 2,
               "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/929"
-            },
-            {
-              "name": "Annika Chai",
-              "won": 0,
-              "lost": 2,
-              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/931"
             },
             {
               "name": "Emily MacKay",
@@ -431,6 +440,12 @@ window.__RESULTS__ = {
               "won": 0,
               "lost": 2,
               "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1080"
+            },
+            {
+              "name": "Julie Zysman",
+              "won": 0,
+              "lost": 2,
+              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1092"
             },
             {
               "name": "Katie Brill",
@@ -457,10 +472,10 @@ window.__RESULTS__ = {
               "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1077"
             },
             {
-              "name": "Irene Ouyang",
+              "name": "Zoe de Beco",
               "won": 0,
-              "lost": 3,
-              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/796"
+              "lost": 2,
+              "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1091"
             }
           ]
         }
@@ -4098,8 +4113,8 @@ window.__RESULTS__ = {
       "id": "knockouts",
       "name": "Knockout Competitions",
       "status": "current",
-      "lastSeen": "2026-12-05",
-      "asOf": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "asOf": "2026-12-06",
       "stale": false,
       "teams": [],
       "knockouts": [
@@ -4148,8 +4163,8 @@ window.__RESULTS__ = {
       "id": "61ce80d5",
       "name": "Middlesex Youth & National League - Summer 2026",
       "status": "completed",
-      "lastSeen": "2026-12-05",
-      "asOf": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "asOf": "2026-12-06",
       "stale": false,
       "teams": [
         {
@@ -5185,8 +5200,8 @@ window.__RESULTS__ = {
       "id": "90416c0a",
       "name": "Middlesex Summer League 2026",
       "status": "completed",
-      "lastSeen": "2026-12-05",
-      "asOf": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "asOf": "2026-12-06",
       "stale": false,
       "teams": [
         {
@@ -8852,15 +8867,22 @@ window.__RESULTS__ = {
         {
           "name": "Irene Ouyang",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/1952",
-          "won": 12,
-          "lost": 3,
-          "played": 15
+          "won": 13,
+          "lost": 4,
+          "played": 17
         },
         {
           "name": "Yannick Tandy",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/941",
           "won": 9,
           "lost": 1,
+          "played": 10
+        },
+        {
+          "name": "Annika Chai",
+          "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/931",
+          "won": 6,
+          "lost": 4,
           "played": 10
         },
         {
@@ -8871,25 +8893,11 @@ window.__RESULTS__ = {
           "played": 5
         },
         {
-          "name": "Annika Chai",
-          "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/716",
-          "won": 5,
-          "lost": 3,
-          "played": 8
-        },
-        {
           "name": "Zara Danesh",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/722",
           "won": 4,
           "lost": 8,
           "played": 12
-        },
-        {
-          "name": "Zoe de Beco",
-          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/811",
-          "won": 3,
-          "lost": 1,
-          "played": 4
         },
         {
           "name": "Francesco Buffi",
@@ -8911,6 +8919,13 @@ window.__RESULTS__ = {
           "won": 3,
           "lost": 2,
           "played": 5
+        },
+        {
+          "name": "Zoe de Beco",
+          "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1091",
+          "won": 3,
+          "lost": 3,
+          "played": 6
         },
         {
           "name": "Anna Vershebeniuk",
@@ -8969,13 +8984,6 @@ window.__RESULTS__ = {
           "played": 6
         },
         {
-          "name": "Julie Zysman",
-          "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/721",
-          "won": 2,
-          "lost": 4,
-          "played": 6
-        },
-        {
           "name": "Kara Hebert",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/818",
           "won": 2,
@@ -8985,6 +8993,13 @@ window.__RESULTS__ = {
         {
           "name": "Alan Wilson",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/1954",
+          "won": 2,
+          "lost": 6,
+          "played": 8
+        },
+        {
+          "name": "Julie Zysman",
+          "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/721",
           "won": 2,
           "lost": 6,
           "played": 8
@@ -10195,15 +10210,22 @@ window.__RESULTS__ = {
     {
       "name": "Irene Ouyang",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/1952",
-      "won": 12,
-      "lost": 3,
-      "played": 15
+      "won": 13,
+      "lost": 4,
+      "played": 17
     },
     {
       "name": "Yannick Tandy",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/941",
       "won": 9,
       "lost": 1,
+      "played": 10
+    },
+    {
+      "name": "Annika Chai",
+      "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/931",
+      "won": 6,
+      "lost": 4,
       "played": 10
     },
     {
@@ -10214,25 +10236,11 @@ window.__RESULTS__ = {
       "played": 5
     },
     {
-      "name": "Annika Chai",
-      "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/716",
-      "won": 5,
-      "lost": 3,
-      "played": 8
-    },
-    {
       "name": "Zara Danesh",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/722",
       "won": 4,
       "lost": 8,
       "played": 12
-    },
-    {
-      "name": "Zoe de Beco",
-      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/811",
-      "won": 3,
-      "lost": 1,
-      "played": 4
     },
     {
       "name": "Francesco Buffi",
@@ -10254,6 +10262,13 @@ window.__RESULTS__ = {
       "won": 3,
       "lost": 2,
       "played": 5
+    },
+    {
+      "name": "Zoe de Beco",
+      "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1091",
+      "won": 3,
+      "lost": 3,
+      "played": 6
     },
     {
       "name": "Anna Vershebeniuk",
@@ -10312,13 +10327,6 @@ window.__RESULTS__ = {
       "played": 6
     },
     {
-      "name": "Julie Zysman",
-      "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/721",
-      "won": 2,
-      "lost": 4,
-      "played": 6
-    },
-    {
       "name": "Kara Hebert",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/818",
       "won": 2,
@@ -10328,6 +10336,13 @@ window.__RESULTS__ = {
     {
       "name": "Alan Wilson",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/1954",
+      "won": 2,
+      "lost": 6,
+      "played": 8
+    },
+    {
+      "name": "Julie Zysman",
+      "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/721",
       "won": 2,
       "lost": 6,
       "played": 8

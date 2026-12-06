@@ -2,18 +2,18 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-06T02:09:40.383Z",
+  "generatedAt": "2026-12-06T15:29:28.825Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
-    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 7,
       "teams": 26,
-      "refreshed": 6,
-      "failed": 0
+      "matches": 552,
+      "players": 36,
+      "stale": 0
     },
     "competitions": [
       {
@@ -38,25 +38,25 @@ window.__RESULTS__ = {
         "id": "knockouts",
         "name": "Knockout Competitions",
         "stale": false,
-        "asOf": "2026-12-05"
+        "asOf": "2026-12-06"
       },
       {
         "id": "61ce80d5",
         "name": "Middlesex Youth & National League - Summer 2026",
         "stale": false,
-        "asOf": "2026-12-05"
+        "asOf": "2026-12-06"
       },
       {
         "id": "90416c0a",
         "name": "Middlesex Summer League 2026",
         "stale": false,
-        "asOf": "2026-12-05"
+        "asOf": "2026-12-06"
       },
       {
         "id": "3057a6b7",
         "name": "Seniors League 2026",
         "stale": false,
-        "asOf": "2026-12-05"
+        "asOf": "2026-12-06"
       }
     ]
   },
@@ -567,6 +567,21 @@ window.__RESULTS__ = {
             },
             {
               "rank": 5,
+              "name": "St Albans Lawn Tennis Club 1",
+              "played": 3,
+              "won": 2,
+              "drawn": 0,
+              "lost": 1,
+              "rubbers": "5-7",
+              "points": 7,
+              "form": [
+                "W",
+                "L",
+                "W"
+              ]
+            },
+            {
+              "rank": 6,
               "name": "Harpenden LTC 1",
               "played": 2,
               "won": 1,
@@ -574,20 +589,6 @@ window.__RESULTS__ = {
               "lost": 1,
               "rubbers": "3-5",
               "points": 4,
-              "form": [
-                "W",
-                "L"
-              ]
-            },
-            {
-              "rank": 6,
-              "name": "St Albans Lawn Tennis Club 1",
-              "played": 2,
-              "won": 1,
-              "drawn": 0,
-              "lost": 1,
-              "rubbers": "2-6",
-              "points": 3,
               "form": [
                 "W",
                 "L"
@@ -610,13 +611,14 @@ window.__RESULTS__ = {
             {
               "rank": 8,
               "name": "Paddington Sports Club 1",
-              "played": 3,
+              "played": 4,
               "won": 0,
               "drawn": 0,
-              "lost": 3,
-              "rubbers": "0-11",
-              "points": 0,
+              "lost": 4,
+              "rubbers": "1-14",
+              "points": 1,
               "form": [
+                "L",
                 "L",
                 "L",
                 "L"
@@ -718,8 +720,8 @@ window.__RESULTS__ = {
             {
               "home": "Paddington Sports Club 1",
               "away": "St Albans Lawn Tennis Club 1",
-              "hs": null,
-              "as": null,
+              "hs": 1,
+              "as": 3,
               "date": "Sun 06/12/2026"
             },
             {
@@ -2017,8 +2019,8 @@ window.__RESULTS__ = {
       "id": "knockouts",
       "name": "Knockout Competitions",
       "status": "current",
-      "lastSeen": "2026-12-05",
-      "asOf": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "asOf": "2026-12-06",
       "stale": false,
       "teams": [],
       "knockouts": [
@@ -2074,8 +2076,8 @@ window.__RESULTS__ = {
       "id": "61ce80d5",
       "name": "Middlesex Youth & National League - Summer 2026",
       "status": "completed",
-      "lastSeen": "2026-12-05",
-      "asOf": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "asOf": "2026-12-06",
       "stale": false,
       "teams": [
         {
@@ -4789,8 +4791,8 @@ window.__RESULTS__ = {
       "id": "90416c0a",
       "name": "Middlesex Summer League 2026",
       "status": "completed",
-      "lastSeen": "2026-12-05",
-      "asOf": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "asOf": "2026-12-06",
       "stale": false,
       "teams": [
         {
@@ -8872,8 +8874,8 @@ window.__RESULTS__ = {
       "id": "3057a6b7",
       "name": "Seniors League 2026",
       "status": "completed",
-      "lastSeen": "2026-12-05",
-      "asOf": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "asOf": "2026-12-06",
       "stale": false,
       "teams": [
         {
