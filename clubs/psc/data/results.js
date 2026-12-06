@@ -2,7 +2,7 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-05T20:26:30.301Z",
+  "generatedAt": "2026-12-06T02:10:05.866Z",
   "sample": false,
   "health": {
     "ok": true,
@@ -12,27 +12,27 @@ window.__RESULTS__ = {
     "totals": {
       "comps": 6,
       "teams": 24,
-      "refreshed": 11,
-      "failed": 1
+      "refreshed": 12,
+      "failed": 0
     },
     "competitions": [
       {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2026-12-05"
+        "asOf": "2026-12-06"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2026-12-05"
+        "asOf": "2026-12-06"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2026-12-05"
+        "asOf": "2026-12-06"
       },
       {
         "id": "knockouts",
@@ -59,8 +59,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-05",
-      "asOf": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "asOf": "2026-12-06",
       "stale": false,
       "teams": [
         {
@@ -470,8 +470,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2026-12-05",
-      "asOf": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "asOf": "2026-12-06",
       "stale": false,
       "teams": [
         {
@@ -1399,8 +1399,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-05",
-      "asOf": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "asOf": "2026-12-06",
       "stale": false,
       "teams": [
         {
