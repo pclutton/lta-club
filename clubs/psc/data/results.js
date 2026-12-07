@@ -2,18 +2,18 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-07T02:20:47.413Z",
+  "generatedAt": "2026-12-07T18:57:58.028Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
-    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 6,
       "teams": 24,
-      "refreshed": 12,
-      "failed": 0
+      "matches": 554,
+      "players": 62,
+      "stale": 0
     },
     "competitions": [
       {
@@ -38,19 +38,19 @@ window.__RESULTS__ = {
         "id": "knockouts",
         "name": "Knockout Competitions",
         "stale": false,
-        "asOf": "2026-12-06"
+        "asOf": "2026-12-07"
       },
       {
         "id": "61ce80d5",
         "name": "Middlesex Youth & National League - Summer 2026",
         "stale": false,
-        "asOf": "2026-12-06"
+        "asOf": "2026-12-07"
       },
       {
         "id": "90416c0a",
         "name": "Middlesex Summer League 2026",
         "stale": false,
-        "asOf": "2026-12-06"
+        "asOf": "2026-12-07"
       }
     ]
   },
@@ -1044,8 +1044,8 @@ window.__RESULTS__ = {
             {
               "home": "Paddington Sports Club 1",
               "away": "Barnet Lawn Tennis Club 1",
-              "hs": null,
-              "as": null,
+              "hs": 4,
+              "as": 4,
               "date": "Sun 06/12/2026"
             },
             {
@@ -1067,7 +1067,7 @@ window.__RESULTS__ = {
               "away": "West Middlesex Lawn Tennis Club Ltd 1",
               "hs": null,
               "as": null,
-              "date": "Sun 17/01/2027"
+              "date": "Sat 16/01/2027"
             },
             {
               "home": "Teddington Lawn Tennis Club 1",
@@ -1116,6 +1116,30 @@ window.__RESULTS__ = {
           "fixtures": [],
           "players": [
             {
+              "name": "David Kane",
+              "won": 1,
+              "lost": 0,
+              "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/872"
+            },
+            {
+              "name": "Jack Fresnais",
+              "won": 1,
+              "lost": 2,
+              "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/737"
+            },
+            {
+              "name": "Alan Wilson",
+              "won": 0,
+              "lost": 0,
+              "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/875"
+            },
+            {
+              "name": "David Sweeney",
+              "won": 0,
+              "lost": 1,
+              "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/874"
+            },
+            {
               "name": "Guillaume Jammes",
               "won": 0,
               "lost": 1,
@@ -1134,15 +1158,9 @@ window.__RESULTS__ = {
               "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/748"
             },
             {
-              "name": "Jack Fresnais",
-              "won": 0,
-              "lost": 2,
-              "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/737"
-            },
-            {
               "name": "Justin Kaczender",
               "won": 0,
-              "lost": 2,
+              "lost": 3,
               "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/749"
             }
           ]
@@ -4118,8 +4136,8 @@ window.__RESULTS__ = {
       "id": "knockouts",
       "name": "Knockout Competitions",
       "status": "current",
-      "lastSeen": "2026-12-06",
-      "asOf": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "asOf": "2026-12-07",
       "stale": false,
       "teams": [],
       "knockouts": [
@@ -4168,8 +4186,8 @@ window.__RESULTS__ = {
       "id": "61ce80d5",
       "name": "Middlesex Youth & National League - Summer 2026",
       "status": "completed",
-      "lastSeen": "2026-12-06",
-      "asOf": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "asOf": "2026-12-07",
       "stale": false,
       "teams": [
         {
@@ -5205,8 +5223,8 @@ window.__RESULTS__ = {
       "id": "90416c0a",
       "name": "Middlesex Summer League 2026",
       "status": "completed",
-      "lastSeen": "2026-12-06",
-      "asOf": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "asOf": "2026-12-07",
       "stale": false,
       "teams": [
         {
@@ -8968,6 +8986,13 @@ window.__RESULTS__ = {
           "played": 3
         },
         {
+          "name": "David Kane",
+          "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/3176",
+          "won": 2,
+          "lost": 1,
+          "played": 3
+        },
+        {
           "name": "Nadia Essa",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/816",
           "won": 2,
@@ -9010,13 +9035,6 @@ window.__RESULTS__ = {
           "played": 8
         },
         {
-          "name": "David Kane",
-          "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/3176",
-          "won": 1,
-          "lost": 1,
-          "played": 2
-        },
-        {
           "name": "Jack Bishop",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/1317",
           "won": 1,
@@ -9043,6 +9061,13 @@ window.__RESULTS__ = {
           "won": 1,
           "lost": 1,
           "played": 2
+        },
+        {
+          "name": "Jack Fresnais",
+          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/737",
+          "won": 1,
+          "lost": 2,
+          "played": 3
         },
         {
           "name": "Emma Wardle",
@@ -9078,6 +9103,13 @@ window.__RESULTS__ = {
           "won": 1,
           "lost": 5,
           "played": 6
+        },
+        {
+          "name": "David Sweeney",
+          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/874",
+          "won": 0,
+          "lost": 1,
+          "played": 1
         },
         {
           "name": "Guillaume Jammes",
@@ -9157,20 +9189,6 @@ window.__RESULTS__ = {
           "played": 2
         },
         {
-          "name": "Jack Fresnais",
-          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/737",
-          "won": 0,
-          "lost": 2,
-          "played": 2
-        },
-        {
-          "name": "Justin Kaczender",
-          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/749",
-          "won": 0,
-          "lost": 2,
-          "played": 2
-        },
-        {
           "name": "Katie Brill",
           "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1075",
           "won": 0,
@@ -9239,6 +9257,13 @@ window.__RESULTS__ = {
           "won": 0,
           "lost": 2,
           "played": 2
+        },
+        {
+          "name": "Justin Kaczender",
+          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/749",
+          "won": 0,
+          "lost": 3,
+          "played": 3
         },
         {
           "name": "Pablo Francey",
@@ -10311,6 +10336,13 @@ window.__RESULTS__ = {
       "played": 3
     },
     {
+      "name": "David Kane",
+      "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/3176",
+      "won": 2,
+      "lost": 1,
+      "played": 3
+    },
+    {
       "name": "Nadia Essa",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/816",
       "won": 2,
@@ -10353,13 +10385,6 @@ window.__RESULTS__ = {
       "played": 8
     },
     {
-      "name": "David Kane",
-      "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/3176",
-      "won": 1,
-      "lost": 1,
-      "played": 2
-    },
-    {
       "name": "Jack Bishop",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/1317",
       "won": 1,
@@ -10386,6 +10411,13 @@ window.__RESULTS__ = {
       "won": 1,
       "lost": 1,
       "played": 2
+    },
+    {
+      "name": "Jack Fresnais",
+      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/737",
+      "won": 1,
+      "lost": 2,
+      "played": 3
     },
     {
       "name": "Emma Wardle",
@@ -10421,6 +10453,13 @@ window.__RESULTS__ = {
       "won": 1,
       "lost": 5,
       "played": 6
+    },
+    {
+      "name": "David Sweeney",
+      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/874",
+      "won": 0,
+      "lost": 1,
+      "played": 1
     },
     {
       "name": "Guillaume Jammes",
@@ -10500,20 +10539,6 @@ window.__RESULTS__ = {
       "played": 2
     },
     {
-      "name": "Jack Fresnais",
-      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/737",
-      "won": 0,
-      "lost": 2,
-      "played": 2
-    },
-    {
-      "name": "Justin Kaczender",
-      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/749",
-      "won": 0,
-      "lost": 2,
-      "played": 2
-    },
-    {
       "name": "Katie Brill",
       "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1075",
       "won": 0,
@@ -10582,6 +10607,13 @@ window.__RESULTS__ = {
       "won": 0,
       "lost": 2,
       "played": 2
+    },
+    {
+      "name": "Justin Kaczender",
+      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/749",
+      "won": 0,
+      "lost": 3,
+      "played": 3
     },
     {
       "name": "Pablo Francey",
