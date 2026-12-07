@@ -2,7 +2,7 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-06T20:04:00.656Z",
+  "generatedAt": "2026-12-07T02:20:47.413Z",
   "sample": false,
   "health": {
     "ok": true,
@@ -20,19 +20,19 @@ window.__RESULTS__ = {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2026-12-06"
+        "asOf": "2026-12-07"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2026-12-06"
+        "asOf": "2026-12-07"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2026-12-06"
+        "asOf": "2026-12-07"
       },
       {
         "id": "knockouts",
@@ -59,8 +59,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-06",
-      "asOf": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "asOf": "2026-12-07",
       "stale": false,
       "teams": [
         {
@@ -83,6 +83,21 @@ window.__RESULTS__ = {
           "standings": [
             {
               "rank": 1,
+              "name": "Windsor Lawn Tennis Club 1",
+              "played": 3,
+              "won": 3,
+              "drawn": 0,
+              "lost": 0,
+              "rubbers": "11-1",
+              "points": 14,
+              "form": [
+                "W",
+                "W",
+                "W"
+              ]
+            },
+            {
+              "rank": 2,
               "name": "Halton Tennis Centre 1",
               "played": 2,
               "won": 2,
@@ -96,7 +111,7 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 2,
+              "rank": 3,
               "name": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
               "played": 3,
               "won": 2,
@@ -107,20 +122,6 @@ window.__RESULTS__ = {
               "form": [
                 "W",
                 "L",
-                "W"
-              ]
-            },
-            {
-              "rank": 3,
-              "name": "Windsor Lawn Tennis Club 1",
-              "played": 2,
-              "won": 2,
-              "drawn": 0,
-              "lost": 0,
-              "rubbers": "7-1",
-              "points": 9,
-              "form": [
-                "W",
                 "W"
               ]
             },
@@ -170,13 +171,14 @@ window.__RESULTS__ = {
             {
               "rank": 7,
               "name": "Hazelwood Lawn Tennis & Squash Club 1",
-              "played": 2,
+              "played": 3,
               "won": 0,
               "drawn": 0,
-              "lost": 2,
-              "rubbers": "1-7",
+              "lost": 3,
+              "rubbers": "1-11",
               "points": 1,
               "form": [
+                "L",
                 "L",
                 "L"
               ]
@@ -286,8 +288,8 @@ window.__RESULTS__ = {
             {
               "home": "Windsor Lawn Tennis Club 1",
               "away": "Hazelwood Lawn Tennis & Squash Club 1",
-              "hs": null,
-              "as": null,
+              "hs": 4,
+              "as": 0,
               "date": "Sun 06/12/2026"
             },
             {
@@ -485,8 +487,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2026-12-06",
-      "asOf": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "asOf": "2026-12-07",
       "stale": false,
       "teams": [
         {
@@ -927,20 +929,21 @@ window.__RESULTS__ = {
           "standings": [
             {
               "rank": 1,
-              "name": "David Lloyd Club Finchley 1",
-              "played": 1,
-              "won": 1,
+              "name": "The Parsons Green Club 1",
+              "played": 2,
+              "won": 2,
               "drawn": 0,
               "lost": 0,
-              "rubbers": "12-0",
-              "points": 2,
+              "rubbers": "20-4",
+              "points": 4,
               "form": [
+                "W",
                 "W"
               ]
             },
             {
               "rank": 2,
-              "name": "The Parsons Green Club 1",
+              "name": "David Lloyd Club Finchley 1",
               "played": 1,
               "won": 1,
               "drawn": 0,
@@ -965,13 +968,15 @@ window.__RESULTS__ = {
             {
               "rank": 4,
               "name": "Teddington Lawn Tennis Club 1",
-              "played": 0,
+              "played": 1,
               "won": 0,
               "drawn": 0,
-              "lost": 0,
-              "rubbers": "0-0",
+              "lost": 1,
+              "rubbers": "4-8",
               "points": 0,
-              "form": []
+              "form": [
+                "L"
+              ]
             },
             {
               "rank": 5,
@@ -1046,8 +1051,8 @@ window.__RESULTS__ = {
             {
               "home": "The Parsons Green Club 1",
               "away": "Teddington Lawn Tennis Club 1",
-              "hs": null,
-              "as": null,
+              "hs": 8,
+              "as": 4,
               "date": "Sun 06/12/2026"
             },
             {
@@ -1414,8 +1419,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-06",
-      "asOf": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "asOf": "2026-12-07",
       "stale": false,
       "teams": [
         {
