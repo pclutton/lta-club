@@ -2,37 +2,37 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-07T18:55:06.472Z",
+  "generatedAt": "2026-12-08T01:34:08.954Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
+    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 7,
       "teams": 26,
-      "matches": 552,
-      "players": 36,
-      "stale": 0
+      "refreshed": 6,
+      "failed": 0
     },
     "competitions": [
       {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-08"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-08"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-08"
       },
       {
         "id": "knockouts",
@@ -65,8 +65,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-07",
-      "asOf": "2026-12-07",
+      "lastSeen": "2026-12-08",
+      "asOf": "2026-12-08",
       "stale": false,
       "teams": [
         {
@@ -512,6 +512,21 @@ window.__RESULTS__ = {
           "standings": [
             {
               "rank": 1,
+              "name": "Halton Tennis Centre 1",
+              "played": 3,
+              "won": 3,
+              "drawn": 0,
+              "lost": 0,
+              "rubbers": "12-0",
+              "points": 15,
+              "form": [
+                "W",
+                "W",
+                "W"
+              ]
+            },
+            {
+              "rank": 2,
               "name": "Windsor Lawn Tennis Club 1",
               "played": 3,
               "won": 3,
@@ -521,20 +536,6 @@ window.__RESULTS__ = {
               "points": 14,
               "form": [
                 "W",
-                "W",
-                "W"
-              ]
-            },
-            {
-              "rank": 2,
-              "name": "Halton Tennis Centre 1",
-              "played": 2,
-              "won": 2,
-              "drawn": 0,
-              "lost": 0,
-              "rubbers": "8-0",
-              "points": 10,
-              "form": [
                 "W",
                 "W"
               ]
@@ -586,14 +587,15 @@ window.__RESULTS__ = {
             {
               "rank": 6,
               "name": "Harpenden LTC 1",
-              "played": 2,
+              "played": 3,
               "won": 1,
               "drawn": 0,
-              "lost": 1,
-              "rubbers": "3-5",
+              "lost": 2,
+              "rubbers": "3-9",
               "points": 4,
               "form": [
                 "W",
+                "L",
                 "L"
               ]
             },
@@ -703,8 +705,8 @@ window.__RESULTS__ = {
             {
               "home": "Harpenden LTC 1",
               "away": "Halton Tennis Centre 1",
-              "hs": null,
-              "as": null,
+              "hs": 0,
+              "as": 4,
               "date": "Sat 05/12/2026"
             },
             {
@@ -886,8 +888,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2026-12-07",
-      "asOf": "2026-12-07",
+      "lastSeen": "2026-12-08",
+      "asOf": "2026-12-08",
       "stale": false,
       "teams": [
         {
@@ -1230,8 +1232,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-07",
-      "asOf": "2026-12-07",
+      "lastSeen": "2026-12-08",
+      "asOf": "2026-12-08",
       "stale": false,
       "teams": [
         {
