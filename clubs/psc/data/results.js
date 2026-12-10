@@ -2,18 +2,18 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-10T02:38:53.124Z",
+  "generatedAt": "2026-12-10T22:18:44.836Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
-    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 6,
       "teams": 24,
-      "refreshed": 12,
-      "failed": 0
+      "matches": 554,
+      "players": 63,
+      "stale": 0
     },
     "competitions": [
       {
@@ -38,19 +38,19 @@ window.__RESULTS__ = {
         "id": "knockouts",
         "name": "Knockout Competitions",
         "stale": false,
-        "asOf": "2026-12-09"
+        "asOf": "2026-12-10"
       },
       {
         "id": "61ce80d5",
         "name": "Middlesex Youth & National League - Summer 2026",
         "stale": false,
-        "asOf": "2026-12-09"
+        "asOf": "2026-12-10"
       },
       {
         "id": "90416c0a",
         "name": "Middlesex Summer League 2026",
         "stale": false,
-        "asOf": "2026-12-09"
+        "asOf": "2026-12-10"
       }
     ]
   },
@@ -899,28 +899,28 @@ window.__RESULTS__ = {
           "fixtures": [],
           "players": [
             {
-              "name": "Arthur Dazet",
-              "won": 0,
-              "lost": 0,
-              "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/914"
-            },
-            {
               "name": "Nicolas Dewell",
-              "won": 0,
+              "won": 2,
               "lost": 0,
               "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/648"
             },
             {
               "name": "Lukas Hederer",
-              "won": 0,
-              "lost": 1,
+              "won": 1,
+              "lost": 2,
               "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/832"
             },
             {
               "name": "Harry Fottrell-Kingstone",
+              "won": 1,
+              "lost": 3,
+              "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/830"
+            },
+            {
+              "name": "Arthur Dazet",
               "won": 0,
               "lost": 2,
-              "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/830"
+              "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/914"
             },
             {
               "name": "Theo Aydinoglu",
@@ -4157,8 +4157,8 @@ window.__RESULTS__ = {
       "id": "knockouts",
       "name": "Knockout Competitions",
       "status": "current",
-      "lastSeen": "2026-12-09",
-      "asOf": "2026-12-09",
+      "lastSeen": "2026-12-10",
+      "asOf": "2026-12-10",
       "stale": false,
       "teams": [],
       "knockouts": [
@@ -4207,8 +4207,8 @@ window.__RESULTS__ = {
       "id": "61ce80d5",
       "name": "Middlesex Youth & National League - Summer 2026",
       "status": "completed",
-      "lastSeen": "2026-12-09",
-      "asOf": "2026-12-09",
+      "lastSeen": "2026-12-10",
+      "asOf": "2026-12-10",
       "stale": false,
       "teams": [
         {
@@ -5244,8 +5244,8 @@ window.__RESULTS__ = {
       "id": "90416c0a",
       "name": "Middlesex Summer League 2026",
       "status": "completed",
-      "lastSeen": "2026-12-09",
-      "asOf": "2026-12-09",
+      "lastSeen": "2026-12-10",
+      "asOf": "2026-12-10",
       "stale": false,
       "teams": [
         {
@@ -9056,6 +9056,13 @@ window.__RESULTS__ = {
           "played": 8
         },
         {
+          "name": "Nicolas Dewell",
+          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/648",
+          "won": 2,
+          "lost": 6,
+          "played": 8
+        },
+        {
           "name": "Jack Bishop",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/1317",
           "won": 1,
@@ -9091,6 +9098,13 @@ window.__RESULTS__ = {
           "played": 3
         },
         {
+          "name": "Lukas Hederer",
+          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/832",
+          "won": 1,
+          "lost": 2,
+          "played": 3
+        },
+        {
           "name": "Emma Wardle",
           "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1080",
           "won": 1,
@@ -9107,6 +9121,13 @@ window.__RESULTS__ = {
         {
           "name": "Giovanna Bellemo",
           "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/606",
+          "won": 1,
+          "lost": 3,
+          "played": 4
+        },
+        {
+          "name": "Harry Fottrell-Kingstone",
+          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/830",
           "won": 1,
           "lost": 3,
           "played": 4
@@ -9147,13 +9168,6 @@ window.__RESULTS__ = {
           "played": 1
         },
         {
-          "name": "Lukas Hederer",
-          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/832",
-          "won": 0,
-          "lost": 1,
-          "played": 1
-        },
-        {
           "name": "Raphael Zechner",
           "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/806",
           "won": 0,
@@ -9189,6 +9203,13 @@ window.__RESULTS__ = {
           "played": 2
         },
         {
+          "name": "Arthur Dazet",
+          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/914",
+          "won": 0,
+          "lost": 2,
+          "played": 2
+        },
+        {
           "name": "Arun Ranganathan",
           "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/944",
           "won": 0,
@@ -9198,13 +9219,6 @@ window.__RESULTS__ = {
         {
           "name": "Desmond Martin",
           "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/748",
-          "won": 0,
-          "lost": 2,
-          "played": 2
-        },
-        {
-          "name": "Harry Fottrell-Kingstone",
-          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/830",
           "won": 0,
           "lost": 2,
           "played": 2
@@ -9324,13 +9338,6 @@ window.__RESULTS__ = {
         {
           "name": "George Schwarzkopf",
           "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/651",
-          "won": 0,
-          "lost": 6,
-          "played": 6
-        },
-        {
-          "name": "Nicolas Dewell",
-          "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/648",
           "won": 0,
           "lost": 6,
           "played": 6
@@ -10406,6 +10413,13 @@ window.__RESULTS__ = {
       "played": 8
     },
     {
+      "name": "Nicolas Dewell",
+      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/648",
+      "won": 2,
+      "lost": 6,
+      "played": 8
+    },
+    {
       "name": "Jack Bishop",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/1317",
       "won": 1,
@@ -10441,6 +10455,13 @@ window.__RESULTS__ = {
       "played": 3
     },
     {
+      "name": "Lukas Hederer",
+      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/832",
+      "won": 1,
+      "lost": 2,
+      "played": 3
+    },
+    {
       "name": "Emma Wardle",
       "url": "https://competitions.lta.org.uk/league/f06aa797-db87-4aae-8882-a5c720ee2874/player/1080",
       "won": 1,
@@ -10457,6 +10478,13 @@ window.__RESULTS__ = {
     {
       "name": "Giovanna Bellemo",
       "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/606",
+      "won": 1,
+      "lost": 3,
+      "played": 4
+    },
+    {
+      "name": "Harry Fottrell-Kingstone",
+      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/830",
       "won": 1,
       "lost": 3,
       "played": 4
@@ -10497,13 +10525,6 @@ window.__RESULTS__ = {
       "played": 1
     },
     {
-      "name": "Lukas Hederer",
-      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/832",
-      "won": 0,
-      "lost": 1,
-      "played": 1
-    },
-    {
       "name": "Raphael Zechner",
       "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/806",
       "won": 0,
@@ -10539,6 +10560,13 @@ window.__RESULTS__ = {
       "played": 2
     },
     {
+      "name": "Arthur Dazet",
+      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/914",
+      "won": 0,
+      "lost": 2,
+      "played": 2
+    },
+    {
       "name": "Arun Ranganathan",
       "url": "https://competitions.lta.org.uk/league/b86e129e-9a10-4e98-9e83-71d5e607e375/player/944",
       "won": 0,
@@ -10548,13 +10576,6 @@ window.__RESULTS__ = {
     {
       "name": "Desmond Martin",
       "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/748",
-      "won": 0,
-      "lost": 2,
-      "played": 2
-    },
-    {
-      "name": "Harry Fottrell-Kingstone",
-      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/830",
       "won": 0,
       "lost": 2,
       "played": 2
@@ -10674,13 +10695,6 @@ window.__RESULTS__ = {
     {
       "name": "George Schwarzkopf",
       "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/651",
-      "won": 0,
-      "lost": 6,
-      "played": 6
-    },
-    {
-      "name": "Nicolas Dewell",
-      "url": "https://competitions.lta.org.uk/league/676686eb-7d35-4816-9be5-ddec7913da16/player/648",
       "won": 0,
       "lost": 6,
       "played": 6
