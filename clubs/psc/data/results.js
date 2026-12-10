@@ -2,37 +2,37 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-09T20:23:59.150Z",
+  "generatedAt": "2026-12-10T02:38:53.124Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
+    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 6,
       "teams": 24,
-      "matches": 554,
-      "players": 62,
-      "stale": 0
+      "refreshed": 12,
+      "failed": 0
     },
     "competitions": [
       {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2026-12-09"
+        "asOf": "2026-12-10"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2026-12-09"
+        "asOf": "2026-12-10"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2026-12-09"
+        "asOf": "2026-12-10"
       },
       {
         "id": "knockouts",
@@ -59,8 +59,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-09",
-      "asOf": "2026-12-09",
+      "lastSeen": "2026-12-10",
+      "asOf": "2026-12-10",
       "stale": false,
       "teams": [
         {
@@ -489,8 +489,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2026-12-09",
-      "asOf": "2026-12-09",
+      "lastSeen": "2026-12-10",
+      "asOf": "2026-12-10",
       "stale": false,
       "teams": [
         {
@@ -748,11 +748,12 @@ window.__RESULTS__ = {
           "leagueUrl": "https://competitions.lta.org.uk/league/676686EB-7D35-4816-9BE5-DDEC7913DA16/draw/25",
           "position": 5,
           "of": 5,
-          "played": 1,
+          "played": 2,
           "won": 0,
-          "lost": 1,
+          "lost": 2,
           "points": 0,
           "form": [
+            "L",
             "L"
           ],
           "standings": [
@@ -772,18 +773,20 @@ window.__RESULTS__ = {
             },
             {
               "rank": 2,
-              "name": "David Lloyd Club Finchley 1",
-              "played": 0,
-              "won": 0,
+              "name": "Coles Green LTC 1",
+              "played": 1,
+              "won": 1,
               "drawn": 0,
               "lost": 0,
-              "rubbers": "0-0",
-              "points": 0,
-              "form": []
+              "rubbers": "6-6",
+              "points": 2,
+              "form": [
+                "W"
+              ]
             },
             {
               "rank": 3,
-              "name": "Coles Green LTC 1",
+              "name": "David Lloyd Club Finchley 1",
               "played": 0,
               "won": 0,
               "drawn": 0,
@@ -808,13 +811,14 @@ window.__RESULTS__ = {
             {
               "rank": 5,
               "name": "Paddington Sports Club 1",
-              "played": 1,
+              "played": 2,
               "won": 0,
               "drawn": 0,
-              "lost": 1,
-              "rubbers": "0-12",
+              "lost": 2,
+              "rubbers": "6-18",
               "points": 0,
               "form": [
+                "L",
                 "L"
               ]
             }
@@ -851,8 +855,8 @@ window.__RESULTS__ = {
             {
               "home": "Paddington Sports Club 1",
               "away": "Coles Green LTC 1",
-              "hs": null,
-              "as": null,
+              "hs": 6,
+              "as": 6,
               "date": "Sun 06/12/2026"
             },
             {
@@ -1451,8 +1455,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-09",
-      "asOf": "2026-12-09",
+      "lastSeen": "2026-12-10",
+      "asOf": "2026-12-10",
       "stale": false,
       "teams": [
         {
