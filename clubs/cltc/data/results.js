@@ -2,18 +2,18 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-11T05:32:25.853Z",
+  "generatedAt": "2026-12-11T23:07:23.314Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
-    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 7,
       "teams": 26,
-      "refreshed": 6,
-      "failed": 0
+      "matches": 552,
+      "players": 36,
+      "stale": 0
     },
     "competitions": [
       {
@@ -38,25 +38,25 @@ window.__RESULTS__ = {
         "id": "knockouts",
         "name": "Knockout Competitions",
         "stale": false,
-        "asOf": "2026-12-10"
+        "asOf": "2026-12-11"
       },
       {
         "id": "61ce80d5",
         "name": "Middlesex Youth & National League - Summer 2026",
         "stale": false,
-        "asOf": "2026-12-10"
+        "asOf": "2026-12-11"
       },
       {
         "id": "90416c0a",
         "name": "Middlesex Summer League 2026",
         "stale": false,
-        "asOf": "2026-12-10"
+        "asOf": "2026-12-11"
       },
       {
         "id": "3057a6b7",
         "name": "Seniors League 2026",
         "stale": false,
-        "asOf": "2026-12-10"
+        "asOf": "2026-12-11"
       }
     ]
   },
@@ -1458,18 +1458,18 @@ window.__RESULTS__ = {
               "date": "Fri 20/11/2026"
             },
             {
-              "home": "Paddington Sports Club 3",
-              "away": "Mercury LTC 1",
-              "hs": null,
-              "as": null,
-              "date": "Thu 03/12/2026"
-            },
-            {
               "home": "Paddington Sports Club 2",
               "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
               "hs": null,
               "as": null,
               "date": "Tue 08/12/2026"
+            },
+            {
+              "home": "Paddington Sports Club 3",
+              "away": "Mercury LTC 1",
+              "hs": null,
+              "as": null,
+              "date": "Tue 22/12/2026"
             },
             {
               "home": "Temple Fortune Club 1",
@@ -1634,7 +1634,7 @@ window.__RESULTS__ = {
           "division": "Division 1 North East",
           "pscName": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
           "leagueUrl": "https://competitions.lta.org.uk/league/B86E129E-9A10-4E98-9E83-71D5E607E375/draw/7",
-          "position": 5,
+          "position": 6,
           "of": 8,
           "played": 3,
           "won": 1,
@@ -1692,6 +1692,21 @@ window.__RESULTS__ = {
             },
             {
               "rank": 4,
+              "name": "West Heath Lawn Tennis Club Limited 1",
+              "played": 4,
+              "won": 1,
+              "drawn": 1,
+              "lost": 2,
+              "rubbers": "30-34",
+              "points": 30,
+              "form": [
+                "L",
+                "L",
+                "W"
+              ]
+            },
+            {
+              "rank": 5,
               "name": "Brondesbury Sports Club 1",
               "played": 3,
               "won": 1,
@@ -1706,7 +1721,7 @@ window.__RESULTS__ = {
               ]
             },
             {
-              "rank": 5,
+              "rank": 6,
               "name": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
               "played": 3,
               "won": 1,
@@ -1717,20 +1732,6 @@ window.__RESULTS__ = {
               "form": [
                 "L",
                 "W"
-              ]
-            },
-            {
-              "rank": 6,
-              "name": "West Heath Lawn Tennis Club Limited 1",
-              "played": 3,
-              "won": 0,
-              "drawn": 1,
-              "lost": 2,
-              "rubbers": "16-32",
-              "points": 16,
-              "form": [
-                "L",
-                "L"
               ]
             },
             {
@@ -1749,13 +1750,14 @@ window.__RESULTS__ = {
             {
               "rank": 8,
               "name": "David Lloyd Club Finchley 1",
-              "played": 3,
+              "played": 4,
               "won": 0,
               "drawn": 0,
-              "lost": 3,
-              "rubbers": "8-40",
-              "points": 8,
+              "lost": 4,
+              "rubbers": "10-54",
+              "points": 10,
               "form": [
+                "L",
                 "L",
                 "L",
                 "L"
@@ -1850,8 +1852,8 @@ window.__RESULTS__ = {
             {
               "home": "West Heath Lawn Tennis Club Limited 1",
               "away": "David Lloyd Club Finchley 1",
-              "hs": null,
-              "as": null,
+              "hs": 14,
+              "as": 2,
               "date": "Thu 10/12/2026"
             },
             {
@@ -2025,8 +2027,8 @@ window.__RESULTS__ = {
       "id": "knockouts",
       "name": "Knockout Competitions",
       "status": "current",
-      "lastSeen": "2026-12-10",
-      "asOf": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "asOf": "2026-12-11",
       "stale": false,
       "teams": [],
       "knockouts": [
@@ -2082,8 +2084,8 @@ window.__RESULTS__ = {
       "id": "61ce80d5",
       "name": "Middlesex Youth & National League - Summer 2026",
       "status": "completed",
-      "lastSeen": "2026-12-10",
-      "asOf": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "asOf": "2026-12-11",
       "stale": false,
       "teams": [
         {
@@ -4797,8 +4799,8 @@ window.__RESULTS__ = {
       "id": "90416c0a",
       "name": "Middlesex Summer League 2026",
       "status": "completed",
-      "lastSeen": "2026-12-10",
-      "asOf": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "asOf": "2026-12-11",
       "stale": false,
       "teams": [
         {
@@ -8880,8 +8882,8 @@ window.__RESULTS__ = {
       "id": "3057a6b7",
       "name": "Seniors League 2026",
       "status": "completed",
-      "lastSeen": "2026-12-10",
-      "asOf": "2026-12-10",
+      "lastSeen": "2026-12-11",
+      "asOf": "2026-12-11",
       "stale": false,
       "teams": [
         {
