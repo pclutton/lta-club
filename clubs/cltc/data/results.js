@@ -2,37 +2,37 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-11T23:07:23.314Z",
+  "generatedAt": "2026-12-12T05:28:01.188Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
+    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 7,
       "teams": 26,
-      "matches": 552,
-      "players": 36,
-      "stale": 0
+      "refreshed": 6,
+      "failed": 0
     },
     "competitions": [
       {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2026-12-11"
+        "asOf": "2026-12-12"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2026-12-11"
+        "asOf": "2026-12-12"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2026-12-11"
+        "asOf": "2026-12-12"
       },
       {
         "id": "knockouts",
@@ -65,8 +65,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-11",
-      "asOf": "2026-12-11",
+      "lastSeen": "2026-12-12",
+      "asOf": "2026-12-12",
       "stale": false,
       "teams": [
         {
@@ -888,8 +888,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2026-12-11",
-      "asOf": "2026-12-11",
+      "lastSeen": "2026-12-12",
+      "asOf": "2026-12-12",
       "stale": false,
       "teams": [
         {
@@ -1232,8 +1232,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-11",
-      "asOf": "2026-12-11",
+      "lastSeen": "2026-12-12",
+      "asOf": "2026-12-12",
       "stale": false,
       "teams": [
         {
