@@ -2,18 +2,18 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-13T04:04:34.038Z",
+  "generatedAt": "2026-12-13T21:13:41.326Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
-    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 6,
       "teams": 24,
-      "refreshed": 12,
-      "failed": 0
+      "matches": 554,
+      "players": 63,
+      "stale": 0
     },
     "competitions": [
       {
@@ -38,19 +38,19 @@ window.__RESULTS__ = {
         "id": "knockouts",
         "name": "Knockout Competitions",
         "stale": false,
-        "asOf": "2026-12-12"
+        "asOf": "2026-12-13"
       },
       {
         "id": "61ce80d5",
         "name": "Middlesex Youth & National League - Summer 2026",
         "stale": false,
-        "asOf": "2026-12-12"
+        "asOf": "2026-12-13"
       },
       {
         "id": "90416c0a",
         "name": "Middlesex Summer League 2026",
         "stale": false,
-        "asOf": "2026-12-12"
+        "asOf": "2026-12-13"
       }
     ]
   },
@@ -948,13 +948,14 @@ window.__RESULTS__ = {
             {
               "rank": 1,
               "name": "The Parsons Green Club 1",
-              "played": 2,
-              "won": 2,
+              "played": 3,
+              "won": 3,
               "drawn": 0,
               "lost": 0,
-              "rubbers": "20-4",
-              "points": 4,
+              "rubbers": "32-4",
+              "points": 6,
               "form": [
+                "W",
                 "W",
                 "W"
               ]
@@ -962,14 +963,15 @@ window.__RESULTS__ = {
             {
               "rank": 2,
               "name": "David Lloyd Club Finchley 1",
-              "played": 1,
+              "played": 2,
               "won": 1,
               "drawn": 0,
-              "lost": 0,
-              "rubbers": "12-0",
+              "lost": 1,
+              "rubbers": "12-12",
               "points": 2,
               "form": [
-                "W"
+                "W",
+                "L"
               ]
             },
             {
@@ -1076,8 +1078,8 @@ window.__RESULTS__ = {
             {
               "home": "The Parsons Green Club 1",
               "away": "David Lloyd Club Finchley 1",
-              "hs": null,
-              "as": null,
+              "hs": 12,
+              "as": 0,
               "date": "Sun 13/12/2026"
             },
             {
@@ -4162,8 +4164,8 @@ window.__RESULTS__ = {
       "id": "knockouts",
       "name": "Knockout Competitions",
       "status": "current",
-      "lastSeen": "2026-12-12",
-      "asOf": "2026-12-12",
+      "lastSeen": "2026-12-13",
+      "asOf": "2026-12-13",
       "stale": false,
       "teams": [],
       "knockouts": [
@@ -4212,8 +4214,8 @@ window.__RESULTS__ = {
       "id": "61ce80d5",
       "name": "Middlesex Youth & National League - Summer 2026",
       "status": "completed",
-      "lastSeen": "2026-12-12",
-      "asOf": "2026-12-12",
+      "lastSeen": "2026-12-13",
+      "asOf": "2026-12-13",
       "stale": false,
       "teams": [
         {
@@ -5249,8 +5251,8 @@ window.__RESULTS__ = {
       "id": "90416c0a",
       "name": "Middlesex Summer League 2026",
       "status": "completed",
-      "lastSeen": "2026-12-12",
-      "asOf": "2026-12-12",
+      "lastSeen": "2026-12-13",
+      "asOf": "2026-12-13",
       "stale": false,
       "teams": [
         {
