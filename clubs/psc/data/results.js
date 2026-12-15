@@ -2,55 +2,55 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-14T03:30:07.078Z",
+  "generatedAt": "2026-12-15T01:09:32.229Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
-    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 6,
       "teams": 24,
-      "refreshed": 12,
-      "failed": 0
+      "matches": 554,
+      "players": 63,
+      "stale": 0
     },
     "competitions": [
       {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2026-12-14"
+        "asOf": "2026-12-15"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2026-12-14"
+        "asOf": "2026-12-15"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2026-12-14"
+        "asOf": "2026-12-15"
       },
       {
         "id": "knockouts",
         "name": "Knockout Competitions",
         "stale": false,
-        "asOf": "2026-12-13"
+        "asOf": "2026-12-15"
       },
       {
         "id": "61ce80d5",
         "name": "Middlesex Youth & National League - Summer 2026",
         "stale": false,
-        "asOf": "2026-12-13"
+        "asOf": "2026-12-15"
       },
       {
         "id": "90416c0a",
         "name": "Middlesex Summer League 2026",
         "stale": false,
-        "asOf": "2026-12-13"
+        "asOf": "2026-12-15"
       }
     ]
   },
@@ -59,8 +59,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-14",
-      "asOf": "2026-12-14",
+      "lastSeen": "2026-12-15",
+      "asOf": "2026-12-15",
       "stale": false,
       "teams": [
         {
@@ -489,8 +489,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2026-12-14",
-      "asOf": "2026-12-14",
+      "lastSeen": "2026-12-15",
+      "asOf": "2026-12-15",
       "stale": false,
       "teams": [
         {
@@ -664,11 +664,11 @@ window.__RESULTS__ = {
               "date": "Sun 29/11/2026"
             },
             {
-              "home": "Uxbridge LTC 1",
-              "away": "The Queens Club Limited 1",
+              "home": "The Queens Club Limited 1",
+              "away": "Uxbridge LTC 1",
               "hs": null,
               "as": null,
-              "date": "Sat 23/01/2027"
+              "date": "Sun 17/01/2027"
             },
             {
               "home": "David Lloyd Club Finchley 1",
@@ -1457,8 +1457,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-14",
-      "asOf": "2026-12-14",
+      "lastSeen": "2026-12-15",
+      "asOf": "2026-12-15",
       "stale": false,
       "teams": [
         {
@@ -3595,13 +3595,6 @@ window.__RESULTS__ = {
               "date": "Fri 20/11/2026"
             },
             {
-              "home": "David Lloyd Club Hampton 1",
-              "away": "Virgin Active Chiswick Riverside 2",
-              "hs": null,
-              "as": null,
-              "date": "Mon 30/11/2026"
-            },
-            {
               "home": "Paddington Sports Club 3",
               "away": "Twickenham Lawn Tennis Club 1",
               "hs": 4,
@@ -3618,6 +3611,13 @@ window.__RESULTS__ = {
             {
               "home": "Park Sports - Lammas Park 1",
               "away": "Brentham Lawn Tennis Club 1",
+              "hs": null,
+              "as": null,
+              "date": "Fri 22/01/2027"
+            },
+            {
+              "home": "David Lloyd Club Hampton 1",
+              "away": "Virgin Active Chiswick Riverside 2",
               "hs": null,
               "as": null,
               "date": "Fri 22/01/2027"
@@ -4164,8 +4164,8 @@ window.__RESULTS__ = {
       "id": "knockouts",
       "name": "Knockout Competitions",
       "status": "current",
-      "lastSeen": "2026-12-13",
-      "asOf": "2026-12-13",
+      "lastSeen": "2026-12-15",
+      "asOf": "2026-12-15",
       "stale": false,
       "teams": [],
       "knockouts": [
@@ -4214,8 +4214,8 @@ window.__RESULTS__ = {
       "id": "61ce80d5",
       "name": "Middlesex Youth & National League - Summer 2026",
       "status": "completed",
-      "lastSeen": "2026-12-13",
-      "asOf": "2026-12-13",
+      "lastSeen": "2026-12-15",
+      "asOf": "2026-12-15",
       "stale": false,
       "teams": [
         {
@@ -5251,8 +5251,8 @@ window.__RESULTS__ = {
       "id": "90416c0a",
       "name": "Middlesex Summer League 2026",
       "status": "completed",
-      "lastSeen": "2026-12-13",
-      "asOf": "2026-12-13",
+      "lastSeen": "2026-12-15",
+      "asOf": "2026-12-15",
       "stale": false,
       "teams": [
         {
