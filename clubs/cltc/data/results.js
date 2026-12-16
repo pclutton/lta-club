@@ -2,18 +2,18 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-16T05:42:48.924Z",
+  "generatedAt": "2026-12-16T16:57:18.483Z",
   "sample": false,
   "health": {
     "ok": true,
     "degraded": false,
-    "mode": "results",
     "warnings": [],
     "totals": {
       "comps": 7,
       "teams": 26,
-      "refreshed": 6,
-      "failed": 0
+      "matches": 552,
+      "players": 36,
+      "stale": 0
     },
     "competitions": [
       {
@@ -710,13 +710,6 @@ window.__RESULTS__ = {
               "date": "Sat 05/12/2026"
             },
             {
-              "home": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
-              "away": "Coolhurst LTC 1",
-              "hs": null,
-              "as": null,
-              "date": "Sun 06/12/2026"
-            },
-            {
               "home": "Windsor Lawn Tennis Club 1",
               "away": "Hazelwood Lawn Tennis & Squash Club 1",
               "hs": 4,
@@ -794,8 +787,15 @@ window.__RESULTS__ = {
               "date": "Sun 07/02/2027"
             },
             {
-              "home": "Paddington Sports Club 1",
+              "home": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
               "away": "Coolhurst LTC 1",
+              "hs": null,
+              "as": null,
+              "date": "Sun 14/02/2027"
+            },
+            {
+              "home": "Harpenden LTC 1",
+              "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
               "hs": null,
               "as": null,
               "date": "Sun 21/02/2027"
@@ -808,15 +808,15 @@ window.__RESULTS__ = {
               "date": "Sun 21/02/2027"
             },
             {
-              "home": "Harpenden LTC 1",
-              "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+              "home": "Halton Tennis Centre 1",
+              "away": "Hazelwood Lawn Tennis & Squash Club 1",
               "hs": null,
               "as": null,
               "date": "Sun 21/02/2027"
             },
             {
-              "home": "Halton Tennis Centre 1",
-              "away": "Hazelwood Lawn Tennis & Squash Club 1",
+              "home": "Paddington Sports Club 1",
+              "away": "Coolhurst LTC 1",
               "hs": null,
               "as": null,
               "date": "Sun 21/02/2027"
