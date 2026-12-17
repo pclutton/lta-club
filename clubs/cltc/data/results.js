@@ -2,22 +2,18 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-17T12:44:40.432Z",
+  "generatedAt": "2026-12-17T17:46:53.581Z",
   "sample": false,
   "health": {
     "ok": true,
-    "degraded": true,
-    "warnings": [
-      "\"Knockout Competitions\" came back incomplete — kept last-good (as of 2026-12-16)",
-      "\"Middlesex Youth & National League - Winter 2026\" was not found this run — kept last-good (as of 2026-12-17)",
-      "\"Middlesex Floodlit League 2026-27\" was not found this run — kept last-good (as of 2026-12-17)"
-    ],
+    "degraded": false,
+    "mode": "results",
+    "warnings": [],
     "totals": {
       "comps": 7,
       "teams": 26,
-      "matches": 84,
-      "players": 36,
-      "stale": 5
+      "refreshed": 6,
+      "failed": 0
     },
     "competitions": [
       {
@@ -29,13 +25,13 @@ window.__RESULTS__ = {
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
-        "stale": true,
+        "stale": false,
         "asOf": "2026-12-17"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
-        "stale": true,
+        "stale": false,
         "asOf": "2026-12-17"
       },
       {
@@ -894,7 +890,7 @@ window.__RESULTS__ = {
       "status": "current",
       "lastSeen": "2026-12-17",
       "asOf": "2026-12-17",
-      "stale": true,
+      "stale": false,
       "teams": [
         {
           "name": "10U Mixed",
@@ -1238,7 +1234,7 @@ window.__RESULTS__ = {
       "status": "current",
       "lastSeen": "2026-12-17",
       "asOf": "2026-12-17",
-      "stale": true,
+      "stale": false,
       "teams": [
         {
           "name": "Mens Doubles",
