@@ -2,18 +2,22 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-17T01:44:09.568Z",
+  "generatedAt": "2026-12-17T12:44:40.432Z",
   "sample": false,
   "health": {
     "ok": true,
-    "degraded": false,
-    "mode": "results",
-    "warnings": [],
+    "degraded": true,
+    "warnings": [
+      "\"Knockout Competitions\" came back incomplete — kept last-good (as of 2026-12-16)",
+      "\"Middlesex Youth & National League - Winter 2026\" was not found this run — kept last-good (as of 2026-12-17)",
+      "\"Middlesex Floodlit League 2026-27\" was not found this run — kept last-good (as of 2026-12-17)"
+    ],
     "totals": {
       "comps": 7,
       "teams": 26,
-      "refreshed": 6,
-      "failed": 0
+      "matches": 84,
+      "players": 36,
+      "stale": 5
     },
     "competitions": [
       {
@@ -25,37 +29,37 @@ window.__RESULTS__ = {
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
-        "stale": false,
+        "stale": true,
         "asOf": "2026-12-17"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
+        "stale": true,
+        "asOf": "2026-12-17"
+      },
+      {
+        "id": "3057a6b7",
+        "name": "Seniors League 2026",
         "stale": false,
         "asOf": "2026-12-17"
       },
       {
         "id": "knockouts",
         "name": "Knockout Competitions",
-        "stale": false,
+        "stale": true,
         "asOf": "2026-12-16"
       },
       {
         "id": "61ce80d5",
         "name": "Middlesex Youth & National League - Summer 2026",
-        "stale": false,
+        "stale": true,
         "asOf": "2026-12-16"
       },
       {
         "id": "90416c0a",
         "name": "Middlesex Summer League 2026",
-        "stale": false,
-        "asOf": "2026-12-16"
-      },
-      {
-        "id": "3057a6b7",
-        "name": "Seniors League 2026",
-        "stale": false,
+        "stale": true,
         "asOf": "2026-12-16"
       }
     ]
@@ -890,7 +894,7 @@ window.__RESULTS__ = {
       "status": "current",
       "lastSeen": "2026-12-17",
       "asOf": "2026-12-17",
-      "stale": false,
+      "stale": true,
       "teams": [
         {
           "name": "10U Mixed",
@@ -1234,7 +1238,7 @@ window.__RESULTS__ = {
       "status": "current",
       "lastSeen": "2026-12-17",
       "asOf": "2026-12-17",
-      "stale": false,
+      "stale": true,
       "teams": [
         {
           "name": "Mens Doubles",
@@ -2024,12 +2028,454 @@ window.__RESULTS__ = {
       ]
     },
     {
+      "id": "3057a6b7",
+      "name": "Seniors League 2026",
+      "status": "completed",
+      "lastSeen": "2026-12-17",
+      "asOf": "2026-12-17",
+      "stale": false,
+      "teams": [
+        {
+          "name": "40/Over",
+          "division": "Division 1",
+          "pscName": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+          "leagueUrl": "https://competitions.lta.org.uk/league/3057A6B7-C664-4833-A537-3321AADCBA44/draw/3",
+          "position": 2,
+          "of": 8,
+          "played": 7,
+          "won": 4,
+          "lost": 2,
+          "points": 84,
+          "form": [
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "standings": [
+            {
+              "rank": 1,
+              "name": "Hazelwood Lawn Tennis & Squash Club 1",
+              "played": 7,
+              "won": 7,
+              "drawn": 0,
+              "lost": 0,
+              "rubbers": "94-18",
+              "points": 94,
+              "form": [
+                "W",
+                "W",
+                "W",
+                "W",
+                "W"
+              ]
+            },
+            {
+              "rank": 2,
+              "name": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+              "played": 7,
+              "won": 4,
+              "drawn": 1,
+              "lost": 2,
+              "rubbers": "84-28",
+              "points": 84,
+              "form": [
+                "W",
+                "L",
+                "W",
+                "W"
+              ]
+            },
+            {
+              "rank": 3,
+              "name": "Coolhurst LTC 1",
+              "played": 7,
+              "won": 4,
+              "drawn": 1,
+              "lost": 2,
+              "rubbers": "66-46",
+              "points": 66,
+              "form": [
+                "L",
+                "W",
+                "L",
+                "W"
+              ]
+            },
+            {
+              "rank": 4,
+              "name": "Teddington Lawn Tennis Club 1",
+              "played": 7,
+              "won": 3,
+              "drawn": 2,
+              "lost": 2,
+              "rubbers": "58-54",
+              "points": 58,
+              "form": [
+                "W",
+                "L",
+                "W",
+                "W",
+                "L"
+              ]
+            },
+            {
+              "rank": 5,
+              "name": "Ealing Lawn Tennis Club 1",
+              "played": 7,
+              "won": 1,
+              "drawn": 4,
+              "lost": 2,
+              "rubbers": "50-62",
+              "points": 50,
+              "form": [
+                "L",
+                "W"
+              ]
+            },
+            {
+              "rank": 6,
+              "name": "The Hurlingham Club 1",
+              "played": 7,
+              "won": 1,
+              "drawn": 2,
+              "lost": 4,
+              "rubbers": "44-68",
+              "points": 44,
+              "form": [
+                "L",
+                "L",
+                "L",
+                "W"
+              ]
+            },
+            {
+              "rank": 7,
+              "name": "Muswell Hill Methodist LTC 1",
+              "played": 7,
+              "won": 1,
+              "drawn": 3,
+              "lost": 3,
+              "rubbers": "42-70",
+              "points": 42,
+              "form": [
+                "L",
+                "L"
+              ]
+            },
+            {
+              "rank": 8,
+              "name": "Totteridge Tennis Club 1",
+              "played": 7,
+              "won": 0,
+              "drawn": 1,
+              "lost": 6,
+              "rubbers": "10-102",
+              "points": 10,
+              "form": [
+                "L",
+                "L",
+                "L",
+                "L"
+              ]
+            }
+          ],
+          "matches": [
+            {
+              "home": "Teddington Lawn Tennis Club 1",
+              "away": "The Hurlingham Club 1",
+              "hs": 8,
+              "as": 8,
+              "date": "Fri 19/09/2025"
+            },
+            {
+              "home": "Totteridge Tennis Club 1",
+              "away": "Coolhurst LTC 1",
+              "hs": 0,
+              "as": 16,
+              "date": "Sun 12/10/2025"
+            },
+            {
+              "home": "Ealing Lawn Tennis Club 1",
+              "away": "Hazelwood Lawn Tennis & Squash Club 1",
+              "hs": 4,
+              "as": 12,
+              "date": "Sun 19/10/2025"
+            },
+            {
+              "home": "Muswell Hill Methodist LTC 1",
+              "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+              "hs": 8,
+              "as": 8,
+              "date": "Sun 08/02/2026"
+            },
+            {
+              "home": "The Hurlingham Club 1",
+              "away": "Coolhurst LTC 1",
+              "hs": 6,
+              "as": 10,
+              "date": "Sun 23/11/2025"
+            },
+            {
+              "home": "Hazelwood Lawn Tennis & Squash Club 1",
+              "away": "Totteridge Tennis Club 1",
+              "hs": 16,
+              "as": 0,
+              "date": "Mon 24/11/2025"
+            },
+            {
+              "home": "Teddington Lawn Tennis Club 1",
+              "away": "Muswell Hill Methodist LTC 1",
+              "hs": 14,
+              "as": 2,
+              "date": "Mon 24/11/2025"
+            },
+            {
+              "home": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+              "away": "Ealing Lawn Tennis Club 1",
+              "hs": 16,
+              "as": 0,
+              "date": "Sat 31/01/2026"
+            },
+            {
+              "home": "Ealing Lawn Tennis Club 1",
+              "away": "Teddington Lawn Tennis Club 1",
+              "hs": 8,
+              "as": 8,
+              "date": "Sun 05/10/2025"
+            },
+            {
+              "home": "Coolhurst LTC 1",
+              "away": "Hazelwood Lawn Tennis & Squash Club 1",
+              "hs": 4,
+              "as": 12,
+              "date": "Fri 12/12/2025"
+            },
+            {
+              "home": "Muswell Hill Methodist LTC 1",
+              "away": "The Hurlingham Club 1",
+              "hs": 14,
+              "as": 2,
+              "date": "Sun 14/12/2025"
+            },
+            {
+              "home": "Totteridge Tennis Club 1",
+              "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+              "hs": 0,
+              "as": 16,
+              "date": "Sun 01/03/2026"
+            },
+            {
+              "home": "Muswell Hill Methodist LTC 1",
+              "away": "Ealing Lawn Tennis Club 1",
+              "hs": 8,
+              "as": 8,
+              "date": "Sun 18/01/2026"
+            },
+            {
+              "home": "The Hurlingham Club 1",
+              "away": "Hazelwood Lawn Tennis & Squash Club 1",
+              "hs": 4,
+              "as": 12,
+              "date": "Sun 18/01/2026"
+            },
+            {
+              "home": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+              "away": "Coolhurst LTC 1",
+              "hs": 6,
+              "as": 10,
+              "date": "Fri 23/01/2026"
+            },
+            {
+              "home": "Teddington Lawn Tennis Club 1",
+              "away": "Totteridge Tennis Club 1",
+              "hs": 16,
+              "as": 0,
+              "date": "Fri 23/01/2026"
+            },
+            {
+              "home": "Totteridge Tennis Club 1",
+              "away": "Muswell Hill Methodist LTC 1",
+              "hs": 8,
+              "as": 8,
+              "date": "Sun 01/02/2026"
+            },
+            {
+              "home": "Coolhurst LTC 1",
+              "away": "Teddington Lawn Tennis Club 1",
+              "hs": 4,
+              "as": 12,
+              "date": "Fri 13/02/2026"
+            },
+            {
+              "home": "Hazelwood Lawn Tennis & Squash Club 1",
+              "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+              "hs": 10,
+              "as": 6,
+              "date": "Fri 13/02/2026"
+            },
+            {
+              "home": "Ealing Lawn Tennis Club 1",
+              "away": "The Hurlingham Club 1",
+              "hs": 8,
+              "as": 8,
+              "date": "Sun 15/02/2026"
+            },
+            {
+              "home": "Teddington Lawn Tennis Club 1",
+              "away": "Hazelwood Lawn Tennis & Squash Club 1",
+              "hs": 0,
+              "as": 16,
+              "date": "Fri 06/03/2026"
+            },
+            {
+              "home": "Muswell Hill Methodist LTC 1",
+              "away": "Coolhurst LTC 1",
+              "hs": 2,
+              "as": 14,
+              "date": "Sun 08/03/2026"
+            },
+            {
+              "home": "The Hurlingham Club 1",
+              "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+              "hs": 0,
+              "as": 16,
+              "date": "Sun 08/03/2026"
+            },
+            {
+              "home": "Ealing Lawn Tennis Club 1",
+              "away": "Totteridge Tennis Club 1",
+              "hs": 14,
+              "as": 2,
+              "date": "Sun 08/03/2026"
+            },
+            {
+              "home": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
+              "away": "Teddington Lawn Tennis Club 1",
+              "hs": 16,
+              "as": 0,
+              "date": "Sat 17/01/2026"
+            },
+            {
+              "home": "Hazelwood Lawn Tennis & Squash Club 1",
+              "away": "Muswell Hill Methodist LTC 1",
+              "hs": 16,
+              "as": 0,
+              "date": "Fri 27/03/2026"
+            },
+            {
+              "home": "Coolhurst LTC 1",
+              "away": "Ealing Lawn Tennis Club 1",
+              "hs": 8,
+              "as": 8,
+              "date": "Fri 27/03/2026"
+            },
+            {
+              "home": "Totteridge Tennis Club 1",
+              "away": "The Hurlingham Club 1",
+              "hs": 0,
+              "as": 16,
+              "date": "Sun 29/03/2026"
+            }
+          ],
+          "results": [],
+          "fixtures": [],
+          "players": [
+            {
+              "name": "Juliet Huggett",
+              "won": 6,
+              "lost": 2,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/374"
+            },
+            {
+              "name": "Javier Gonzalez Lastra",
+              "won": 5,
+              "lost": 1,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/559"
+            },
+            {
+              "name": "Mike Llewellyn",
+              "won": 5,
+              "lost": 1,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/498"
+            },
+            {
+              "name": "Adam Boucher",
+              "won": 3,
+              "lost": 1,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/373"
+            },
+            {
+              "name": "Iain Gannon",
+              "won": 3,
+              "lost": 1,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/560"
+            },
+            {
+              "name": "Gabriela Wilkinson",
+              "won": 2,
+              "lost": 0,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/558"
+            },
+            {
+              "name": "Libby Lyons",
+              "won": 2,
+              "lost": 0,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/646"
+            },
+            {
+              "name": "Logan Mair",
+              "won": 2,
+              "lost": 0,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/649"
+            },
+            {
+              "name": "Rachel Sheridan",
+              "won": 2,
+              "lost": 0,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/647"
+            },
+            {
+              "name": "Shane Weston",
+              "won": 2,
+              "lost": 0,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/663"
+            },
+            {
+              "name": "Natalie Bell",
+              "won": 2,
+              "lost": 2,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/567"
+            },
+            {
+              "name": "Neel Khimasia",
+              "won": 2,
+              "lost": 2,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/372"
+            },
+            {
+              "name": "Cybele Cortina",
+              "won": 2,
+              "lost": 6,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/375"
+            },
+            {
+              "name": "Tashiya Mirando",
+              "won": 0,
+              "lost": 2,
+              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/680"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "knockouts",
       "name": "Knockout Competitions",
-      "status": "current",
-      "lastSeen": "2026-12-16",
+      "status": "completed",
+      "lastSeen": "2026-12-17",
       "asOf": "2026-12-16",
-      "stale": false,
+      "stale": true,
       "teams": [],
       "knockouts": [
         {
@@ -2090,7 +2536,7 @@ window.__RESULTS__ = {
       "status": "completed",
       "lastSeen": "2026-12-16",
       "asOf": "2026-12-16",
-      "stale": false,
+      "stale": true,
       "teams": [
         {
           "name": "Open Mens Division 1",
@@ -4805,7 +5251,7 @@ window.__RESULTS__ = {
       "status": "completed",
       "lastSeen": "2026-12-16",
       "asOf": "2026-12-16",
-      "stale": false,
+      "stale": true,
       "teams": [
         {
           "name": "Mens Doubles (1)",
@@ -8877,448 +9323,6 @@ window.__RESULTS__ = {
               "won": 0,
               "lost": 3,
               "url": "https://competitions.lta.org.uk/league/90416c0a-a17c-4e71-93c5-7c8a860df1cf/player/5506"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3057a6b7",
-      "name": "Seniors League 2026",
-      "status": "completed",
-      "lastSeen": "2026-12-16",
-      "asOf": "2026-12-16",
-      "stale": false,
-      "teams": [
-        {
-          "name": "40/Over",
-          "division": "Division 1",
-          "pscName": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
-          "leagueUrl": "https://competitions.lta.org.uk/league/3057A6B7-C664-4833-A537-3321AADCBA44/draw/3",
-          "position": 2,
-          "of": 8,
-          "played": 7,
-          "won": 4,
-          "lost": 2,
-          "points": 84,
-          "form": [
-            "W",
-            "L",
-            "W",
-            "W"
-          ],
-          "standings": [
-            {
-              "rank": 1,
-              "name": "Hazelwood Lawn Tennis & Squash Club 1",
-              "played": 7,
-              "won": 7,
-              "drawn": 0,
-              "lost": 0,
-              "rubbers": "94-18",
-              "points": 94,
-              "form": [
-                "W",
-                "W",
-                "W",
-                "W",
-                "W"
-              ]
-            },
-            {
-              "rank": 2,
-              "name": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
-              "played": 7,
-              "won": 4,
-              "drawn": 1,
-              "lost": 2,
-              "rubbers": "84-28",
-              "points": 84,
-              "form": [
-                "W",
-                "L",
-                "W",
-                "W"
-              ]
-            },
-            {
-              "rank": 3,
-              "name": "Coolhurst LTC 1",
-              "played": 7,
-              "won": 4,
-              "drawn": 1,
-              "lost": 2,
-              "rubbers": "66-46",
-              "points": 66,
-              "form": [
-                "L",
-                "W",
-                "L",
-                "W"
-              ]
-            },
-            {
-              "rank": 4,
-              "name": "Teddington Lawn Tennis Club 1",
-              "played": 7,
-              "won": 3,
-              "drawn": 2,
-              "lost": 2,
-              "rubbers": "58-54",
-              "points": 58,
-              "form": [
-                "W",
-                "L",
-                "W",
-                "W",
-                "L"
-              ]
-            },
-            {
-              "rank": 5,
-              "name": "Ealing Lawn Tennis Club 1",
-              "played": 7,
-              "won": 1,
-              "drawn": 4,
-              "lost": 2,
-              "rubbers": "50-62",
-              "points": 50,
-              "form": [
-                "L",
-                "W"
-              ]
-            },
-            {
-              "rank": 6,
-              "name": "The Hurlingham Club 1",
-              "played": 7,
-              "won": 1,
-              "drawn": 2,
-              "lost": 4,
-              "rubbers": "44-68",
-              "points": 44,
-              "form": [
-                "L",
-                "L",
-                "L",
-                "W"
-              ]
-            },
-            {
-              "rank": 7,
-              "name": "Muswell Hill Methodist LTC 1",
-              "played": 7,
-              "won": 1,
-              "drawn": 3,
-              "lost": 3,
-              "rubbers": "42-70",
-              "points": 42,
-              "form": [
-                "L",
-                "L"
-              ]
-            },
-            {
-              "rank": 8,
-              "name": "Totteridge Tennis Club 1",
-              "played": 7,
-              "won": 0,
-              "drawn": 1,
-              "lost": 6,
-              "rubbers": "10-102",
-              "points": 10,
-              "form": [
-                "L",
-                "L",
-                "L",
-                "L"
-              ]
-            }
-          ],
-          "matches": [
-            {
-              "home": "Teddington Lawn Tennis Club 1",
-              "away": "The Hurlingham Club 1",
-              "hs": 8,
-              "as": 8,
-              "date": "Fri 19/09/2025"
-            },
-            {
-              "home": "Totteridge Tennis Club 1",
-              "away": "Coolhurst LTC 1",
-              "hs": 0,
-              "as": 16,
-              "date": "Sun 12/10/2025"
-            },
-            {
-              "home": "Ealing Lawn Tennis Club 1",
-              "away": "Hazelwood Lawn Tennis & Squash Club 1",
-              "hs": 4,
-              "as": 12,
-              "date": "Sun 19/10/2025"
-            },
-            {
-              "home": "Muswell Hill Methodist LTC 1",
-              "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
-              "hs": 8,
-              "as": 8,
-              "date": "Sun 08/02/2026"
-            },
-            {
-              "home": "The Hurlingham Club 1",
-              "away": "Coolhurst LTC 1",
-              "hs": 6,
-              "as": 10,
-              "date": "Sun 23/11/2025"
-            },
-            {
-              "home": "Hazelwood Lawn Tennis & Squash Club 1",
-              "away": "Totteridge Tennis Club 1",
-              "hs": 16,
-              "as": 0,
-              "date": "Mon 24/11/2025"
-            },
-            {
-              "home": "Teddington Lawn Tennis Club 1",
-              "away": "Muswell Hill Methodist LTC 1",
-              "hs": 14,
-              "as": 2,
-              "date": "Mon 24/11/2025"
-            },
-            {
-              "home": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
-              "away": "Ealing Lawn Tennis Club 1",
-              "hs": 16,
-              "as": 0,
-              "date": "Sat 31/01/2026"
-            },
-            {
-              "home": "Ealing Lawn Tennis Club 1",
-              "away": "Teddington Lawn Tennis Club 1",
-              "hs": 8,
-              "as": 8,
-              "date": "Sun 05/10/2025"
-            },
-            {
-              "home": "Coolhurst LTC 1",
-              "away": "Hazelwood Lawn Tennis & Squash Club 1",
-              "hs": 4,
-              "as": 12,
-              "date": "Fri 12/12/2025"
-            },
-            {
-              "home": "Muswell Hill Methodist LTC 1",
-              "away": "The Hurlingham Club 1",
-              "hs": 14,
-              "as": 2,
-              "date": "Sun 14/12/2025"
-            },
-            {
-              "home": "Totteridge Tennis Club 1",
-              "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
-              "hs": 0,
-              "as": 16,
-              "date": "Sun 01/03/2026"
-            },
-            {
-              "home": "Muswell Hill Methodist LTC 1",
-              "away": "Ealing Lawn Tennis Club 1",
-              "hs": 8,
-              "as": 8,
-              "date": "Sun 18/01/2026"
-            },
-            {
-              "home": "The Hurlingham Club 1",
-              "away": "Hazelwood Lawn Tennis & Squash Club 1",
-              "hs": 4,
-              "as": 12,
-              "date": "Sun 18/01/2026"
-            },
-            {
-              "home": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
-              "away": "Coolhurst LTC 1",
-              "hs": 6,
-              "as": 10,
-              "date": "Fri 23/01/2026"
-            },
-            {
-              "home": "Teddington Lawn Tennis Club 1",
-              "away": "Totteridge Tennis Club 1",
-              "hs": 16,
-              "as": 0,
-              "date": "Fri 23/01/2026"
-            },
-            {
-              "home": "Totteridge Tennis Club 1",
-              "away": "Muswell Hill Methodist LTC 1",
-              "hs": 8,
-              "as": 8,
-              "date": "Sun 01/02/2026"
-            },
-            {
-              "home": "Coolhurst LTC 1",
-              "away": "Teddington Lawn Tennis Club 1",
-              "hs": 4,
-              "as": 12,
-              "date": "Fri 13/02/2026"
-            },
-            {
-              "home": "Hazelwood Lawn Tennis & Squash Club 1",
-              "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
-              "hs": 10,
-              "as": 6,
-              "date": "Fri 13/02/2026"
-            },
-            {
-              "home": "Ealing Lawn Tennis Club 1",
-              "away": "The Hurlingham Club 1",
-              "hs": 8,
-              "as": 8,
-              "date": "Sun 15/02/2026"
-            },
-            {
-              "home": "Teddington Lawn Tennis Club 1",
-              "away": "Hazelwood Lawn Tennis & Squash Club 1",
-              "hs": 0,
-              "as": 16,
-              "date": "Fri 06/03/2026"
-            },
-            {
-              "home": "Muswell Hill Methodist LTC 1",
-              "away": "Coolhurst LTC 1",
-              "hs": 2,
-              "as": 14,
-              "date": "Sun 08/03/2026"
-            },
-            {
-              "home": "The Hurlingham Club 1",
-              "away": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
-              "hs": 0,
-              "as": 16,
-              "date": "Sun 08/03/2026"
-            },
-            {
-              "home": "Ealing Lawn Tennis Club 1",
-              "away": "Totteridge Tennis Club 1",
-              "hs": 14,
-              "as": 2,
-              "date": "Sun 08/03/2026"
-            },
-            {
-              "home": "Cumberland Lawn Tennis Club & Hampstead Cricket 1",
-              "away": "Teddington Lawn Tennis Club 1",
-              "hs": 16,
-              "as": 0,
-              "date": "Sat 17/01/2026"
-            },
-            {
-              "home": "Hazelwood Lawn Tennis & Squash Club 1",
-              "away": "Muswell Hill Methodist LTC 1",
-              "hs": 16,
-              "as": 0,
-              "date": "Fri 27/03/2026"
-            },
-            {
-              "home": "Coolhurst LTC 1",
-              "away": "Ealing Lawn Tennis Club 1",
-              "hs": 8,
-              "as": 8,
-              "date": "Fri 27/03/2026"
-            },
-            {
-              "home": "Totteridge Tennis Club 1",
-              "away": "The Hurlingham Club 1",
-              "hs": 0,
-              "as": 16,
-              "date": "Sun 29/03/2026"
-            }
-          ],
-          "results": [],
-          "fixtures": [],
-          "players": [
-            {
-              "name": "Juliet Huggett",
-              "won": 6,
-              "lost": 2,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/374"
-            },
-            {
-              "name": "Javier Gonzalez Lastra",
-              "won": 5,
-              "lost": 1,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/559"
-            },
-            {
-              "name": "Mike Llewellyn",
-              "won": 5,
-              "lost": 1,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/498"
-            },
-            {
-              "name": "Adam Boucher",
-              "won": 3,
-              "lost": 1,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/373"
-            },
-            {
-              "name": "Iain Gannon",
-              "won": 3,
-              "lost": 1,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/560"
-            },
-            {
-              "name": "Gabriela Wilkinson",
-              "won": 2,
-              "lost": 0,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/558"
-            },
-            {
-              "name": "Libby Lyons",
-              "won": 2,
-              "lost": 0,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/646"
-            },
-            {
-              "name": "Logan Mair",
-              "won": 2,
-              "lost": 0,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/649"
-            },
-            {
-              "name": "Rachel Sheridan",
-              "won": 2,
-              "lost": 0,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/647"
-            },
-            {
-              "name": "Shane Weston",
-              "won": 2,
-              "lost": 0,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/663"
-            },
-            {
-              "name": "Natalie Bell",
-              "won": 2,
-              "lost": 2,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/567"
-            },
-            {
-              "name": "Neel Khimasia",
-              "won": 2,
-              "lost": 2,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/372"
-            },
-            {
-              "name": "Cybele Cortina",
-              "won": 2,
-              "lost": 6,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/375"
-            },
-            {
-              "name": "Tashiya Mirando",
-              "won": 0,
-              "lost": 2,
-              "url": "https://competitions.lta.org.uk/league/3057a6b7-c664-4833-a537-3321aadcba44/player/680"
             }
           ]
         }
