@@ -2,7 +2,7 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-21T20:55:04.960Z",
+  "generatedAt": "2026-12-22T02:36:02.669Z",
   "sample": false,
   "health": {
     "ok": true,
@@ -20,19 +20,19 @@ window.__RESULTS__ = {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2026-12-21"
+        "asOf": "2026-12-22"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2026-12-21"
+        "asOf": "2026-12-22"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2026-12-21"
+        "asOf": "2026-12-22"
       },
       {
         "id": "knockouts",
@@ -65,8 +65,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-21",
-      "asOf": "2026-12-21",
+      "lastSeen": "2026-12-22",
+      "asOf": "2026-12-22",
       "stale": false,
       "teams": [
         {
@@ -888,8 +888,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2026-12-21",
-      "asOf": "2026-12-21",
+      "lastSeen": "2026-12-22",
+      "asOf": "2026-12-22",
       "stale": false,
       "teams": [
         {
@@ -1232,8 +1232,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2026-12-21",
-      "asOf": "2026-12-21",
+      "lastSeen": "2026-12-22",
+      "asOf": "2026-12-22",
       "stale": false,
       "teams": [
         {
