@@ -2,7 +2,7 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-24T18:28:44.380Z",
+  "generatedAt": "2026-12-24T23:22:53.420Z",
   "sample": false,
   "health": {
     "ok": true,
