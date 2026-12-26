@@ -2,7 +2,7 @@ window.__RESULTS__ = {
   "clubName": "Cumberland Lawn Tennis Club",
   "season": "2026",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2026-12-26T17:29:44.501Z",
+  "generatedAt": "2026-12-26T22:39:20.354Z",
   "sample": false,
   "health": {
     "ok": true,
