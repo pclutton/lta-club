@@ -2,7 +2,7 @@ window.__RESULTS__ = {
   "clubName": "Paddington Sports Club",
   "season": "2027",
   "sourceUrl": "https://competitions.lta.org.uk/association/group/8D228B20-1C00-44D4-B592-3E7216CBDDBF",
-  "generatedAt": "2027-01-01T19:36:46.303Z",
+  "generatedAt": "2027-01-02T01:51:44.383Z",
   "sample": false,
   "health": {
     "ok": true,
@@ -20,19 +20,19 @@ window.__RESULTS__ = {
         "id": "f06aa797",
         "name": "National Premier League 2026-27",
         "stale": false,
-        "asOf": "2027-01-01"
+        "asOf": "2027-01-02"
       },
       {
         "id": "676686eb",
         "name": "Middlesex Youth & National League - Winter 2026",
         "stale": false,
-        "asOf": "2027-01-01"
+        "asOf": "2027-01-02"
       },
       {
         "id": "b86e129e",
         "name": "Middlesex Floodlit League 2026-27",
         "stale": false,
-        "asOf": "2027-01-01"
+        "asOf": "2027-01-02"
       },
       {
         "id": "knockouts",
@@ -59,8 +59,8 @@ window.__RESULTS__ = {
       "id": "f06aa797",
       "name": "National Premier League 2026-27",
       "status": "current",
-      "lastSeen": "2027-01-01",
-      "asOf": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "asOf": "2027-01-02",
       "stale": false,
       "teams": [
         {
@@ -489,8 +489,8 @@ window.__RESULTS__ = {
       "id": "676686eb",
       "name": "Middlesex Youth & National League - Winter 2026",
       "status": "current",
-      "lastSeen": "2027-01-01",
-      "asOf": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "asOf": "2027-01-02",
       "stale": false,
       "teams": [
         {
@@ -1457,8 +1457,8 @@ window.__RESULTS__ = {
       "id": "b86e129e",
       "name": "Middlesex Floodlit League 2026-27",
       "status": "current",
-      "lastSeen": "2027-01-01",
-      "asOf": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "asOf": "2027-01-02",
       "stale": false,
       "teams": [
         {
